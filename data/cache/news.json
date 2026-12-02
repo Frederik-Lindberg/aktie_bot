@@ -1,0 +1,105 @@
+{
+"data": {
+"ADYEN.AS": {
+"score": 0.0,
+"summary": "Ingen væsentlige nyheder; sektoren præget af lave multipler og konkurrence."
+},
+"AMD": {
+"score": 0.35,
+"summary": "Flerårig aftale med Waymo om autonom kørsel og bekræftet 2027-vækstudsigt; aktien steg 8,4%."
+},
+"AMZN": {
+"score": 0.3,
+"summary": "AWS-chef melder om efterspørgsel efter AI-kapacitet og egne chips langt over udbuddet."
+},
+"ASML.AS": {
+"score": 0.1,
+"summary": "Stærk efterspørgsel med reserverede leveringspladser til 2030, men mulig politisk risiko fra Washington."
+},
+"AVGO": {
+"score": 0.3,
+"summary": "Oppenheimer forventer regnskabsslag og opjusteret outlook fra custom AI-chips før regnskab 9. december."
+},
+"BAVA.CO": {
+"score": 0.05,
+"summary": "Ny finansdirektør udnævnt; værdiansættelsesanalyse peger på undervurdering."
+},
+"CAT": {
+"score": 0.2,
+"summary": "Rekordordrebeholdning på $78 mia. og stor datacenterordre; JPMorgan fastholder Overweight."
+},
+"CRM": {
+"score": 0.0,
+"summary": "Regnskab venter onsdag; fokus på om AI-forretningen kan opveje bekymringer."
+},
+"DSV.CO": {
+"score": 0.0,
+"summary": "Ingen væsentlige nyheder"
+},
+"DTE.DE": {
+"score": 0.0,
+"summary": "Ingen nyheder fundet"
+},
+"FLS.CO": {
+"score": 0.0,
+"summary": "Ingen nyheder fundet"
+},
+"GOOGL": {
+"score": 0.4,
+"summary": "Meta nær store TPU-aftaler med Google, og Gemini overhaler Anthropic i forbrug på OpenRouter."
+},
+"ISP.MI": {
+"score": 0.35,
+"summary": "Italiensk konkurrencemyndighed godkender opkøb af Monte dei Paschi med krav om filialsalg."
+},
+"META": {
+"score": 0.2,
+"summary": "Meta nær aftaler for titusinder af milliarder om AI-computekapacitet via Crux AI og Google; øger omkostninger men styrker kapacitet."
+},
+"MSFT": {
+"score": 0.0,
+"summary": "Ingen væsentlige nyheder"
+},
+"NFLX": {
+"score": 0.05,
+"summary": "Netflix blandt tre sidste bydere på VM-rettigheder; rekordtilbagekøb sidste kvartal."
+},
+"NOW": {
+"score": 0.1,
+"summary": "Udvidet AWS-partnerskab om AI-agentstyring og nyt HR-samarbejde med Syndio."
+},
+"NVDA": {
+"score": -0.55,
+"summary": "Indrømmelse om chipsmugling til Kina, DOJ-stævning og kongreshøringer øger regulatorisk og juridisk risiko."
+},
+"ORCL": {
+"score": -0.25,
+"summary": "Dommer afviser Oracles ønske om at afvise obligationsejeres gruppesøgsmål om vildledning ved $18 mia. udstedelse."
+},
+"PLTR": {
+"score": 0.35,
+"summary": "Nye købsanbefalinger fra Bernstein og Stifel samt AI-aftale med FIS sendte aktien 7% op."
+},
+"RHM.DE": {
+"score": -0.6,
+"summary": "Rheinmetall sænker 2030-omsætningsmål markant efter aflyst fregatordre og forsinkelser; Rumænien-ordre på €738 mio. modvægter delvist."
+},
+"SAP.DE": {
+"score": 0.0,
+"summary": "Plan om 10.000 jobnedskæringer kan løfte marginer, men bekræftet cybersikkerhedshændelse trækker ned."
+},
+"SU.PA": {
+"score": 0.15,
+"summary": "Global energieffektiviseringsaftale med Nestlé efter pilot med op til 50% besparelser."
+},
+"UBER": {
+"score": 0.15,
+"summary": "Fuldt førerløse robotaxitests i Bay Area og Motional-lancering i Las Vegas styrker AV-strategien."
+},
+"UNH": {
+"score": -0.2,
+"summary": "Goldman Sachs fjerner UnitedHealth fra sin conviction-liste."
+}
+},
+"date": "2026-12-02"
+}

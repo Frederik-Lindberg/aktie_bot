@@ -4,7 +4,7 @@
  "strategy": "ExpertStrategy",
  "description": "Følger analytikernes anbefalinger og kursmål, insiderhandler og nyhederne (læst af Claude).",
  "created": "2026-12-02T20:42:05+00:00",
- "cash": 53626.144774487635,
+ "cash": 35020.81268643921,
  "start_value": 100000.0,
  "positions": {
   "AMD": {
@@ -41,6 +41,20 @@
    "cost_dkk": 9674.53995894907,
    "opened": "2026-12-02T20:42:05+00:00",
    "peak": 66.33499908447266
+  },
+  "AMZN": {
+   "ticker": "AMZN",
+   "shares": 5,
+   "cost_dkk": 9108.34103113354,
+   "opened": "2026-12-02T20:55:01+00:00",
+   "peak": 262.1650085449219
+  },
+  "AVGO": {
+   "ticker": "AVGO",
+   "shares": 4,
+   "cost_dkk": 9496.991056914883,
+   "opened": "2026-12-02T20:55:01+00:00",
+   "peak": 341.7650146484375
   }
  },
  "trades": [
@@ -103,6 +117,30 @@
    "amount_dkk": 9601.54,
    "fees_dkk": 73.0,
    "reason": "46 analytikere anbefaler i snit \"køb\" (1,6 på skala 1–5), kursmål +48 % over kursen; insidere har netto købt. Nr. 11 på ekspert-ranglisten."
+  },
+  {
+   "time": "2026-12-02T20:55:01+00:00",
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "side": "KØB",
+   "shares": 5,
+   "price": 262.165,
+   "currency": "USD",
+   "amount_dkk": 9036.75,
+   "fees_dkk": 71.59,
+   "reason": "60 analytikere anbefaler i snit \"stærkt køb\" (1,3 på skala 1–5), kursmål +24 % over kursen; nyheder (stemning 0,3): AWS-chef melder om efterspørgsel efter AI-kapacitet og egne chips langt over udbuddet.. Nr. 8 på ekspert-ranglisten."
+  },
+  {
+   "time": "2026-12-02T20:55:01+00:00",
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "side": "KØB",
+   "shares": 4,
+   "price": 341.765,
+   "currency": "USD",
+   "amount_dkk": 9424.43,
+   "fees_dkk": 72.56,
+   "reason": "47 analytikere anbefaler i snit \"stærkt køb\" (1,3 på skala 1–5), kursmål +52 % over kursen; netto 1 nedjustering fra analytikere seneste 30 dage; nyheder (stemning 0,3): Oppenheimer forventer regnskabsslag og opjusteret outlook fra custom AI-chips før regnskab 9. december.. Nr. 9 på ekspert-ranglisten."
   }
  ],
  "history": [
@@ -120,6 +158,11 @@
    "time": "2026-12-02T20:53:52+00:00",
    "value": 99614.05,
    "cash": 53626.14
+  },
+  {
+   "time": "2026-12-02T20:55:01+00:00",
+   "value": 99398.87,
+   "cash": 35020.81
   }
  ]
 }
