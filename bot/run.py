@@ -9,7 +9,7 @@ import argparse
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import config, market, site
+from . import config, market, news, research, site
 from .portfolio import Depot, buy, price_dkk, sell, shares_for_budget
 from .strategies import STRATEGIES
 from .strategies.base import Context
@@ -81,10 +81,16 @@ def main(argv=None):
     now_iso = now.isoformat()
     ctx = build_context(now)
     print(f"{now_iso}: {len(ctx.prices)} kurser, {len(ctx.tradable)} handelbare lige nu")
+    ctx.research = research.load(ctx.fx, now)
+
+    loaded = [(s, load_depot(s, now_iso)) for s in STRATEGIES]
+    wanted = [t for s, d in loaded if hasattr(s, "news_candidates") for t in s.news_candidates(d, ctx)]
+    ctx.news = news.load(list(dict.fromkeys(wanted)), now)
+    if not news.available():
+        print("  nyheder: ingen ANTHROPIC_API_KEY – Ekspert-depotet bruger kun analytikere og insidere")
 
     depots = []
-    for strategy in STRATEGIES:
-        depot = load_depot(strategy, now_iso)
+    for strategy, depot in loaded:
         trades = run_depot(strategy, depot, ctx, now_iso)
         value = depot.history[-1]["value"]
         print(f"  {depot.name}: {len(trades)} handler, værdi {value:,.0f} kr.")

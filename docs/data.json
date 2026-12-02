@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T20:33:23+00:00",
+ "generated": "2026-12-02T20:42:05+00:00",
  "benchmark": "indeks",
  "tradable": 36,
  "depots": [
@@ -8,10 +8,10 @@
    "name": "Trend",
    "description": "Køber aktier i stærk og stabil optrend (momentum) og sælger, når trenden knækker.",
    "created": "2026-12-02T20:30:20+00:00",
-   "value": 99633.53,
+   "value": 99623.08,
    "cash": 53920.5,
    "start_value": 100000.0,
-   "return_pct": -0.37,
+   "return_pct": -0.38,
    "fees_total": 359.3,
    "n_trades": 5,
    "history": [
@@ -26,6 +26,10 @@
     {
      "t": "2026-12-02T20:33:23+00:00",
      "v": 99633.53
+    },
+    {
+     "t": "2026-12-02T20:42:05+00:00",
+     "v": 99623.08
     }
    ],
    "positions": [
@@ -33,12 +37,12 @@
      "ticker": "ABBV",
      "name": "AbbVie",
      "shares": 5,
-     "price": 286.09,
+     "price": 286.28,
      "currency": "USD",
-     "value_dkk": 9861.79,
+     "value_dkk": 9867.46,
      "cost_dkk": 9941.34,
-     "pnl_dkk": -79.54,
-     "pnl_pct": -0.8,
+     "pnl_dkk": -73.88,
+     "pnl_pct": -0.74,
      "weight_pct": 9.9,
      "opened": "2026-12-02T20:32:20+00:00"
     },
@@ -48,10 +52,10 @@
      "shares": 8,
      "price": 174.1,
      "currency": "USD",
-     "value_dkk": 9602.23,
+     "value_dkk": 9601.36,
      "cost_dkk": 9674.42,
-     "pnl_dkk": -72.19,
-     "pnl_pct": -0.75,
+     "pnl_dkk": -73.06,
+     "pnl_pct": -0.76,
      "weight_pct": 9.64,
      "opened": "2026-12-02T20:30:20+00:00"
     },
@@ -59,12 +63,12 @@
      "ticker": "MA",
      "name": "Mastercard",
      "shares": 2,
-     "price": 675.15,
+     "price": 675.06,
      "currency": "USD",
-     "value_dkk": 9309.16,
+     "value_dkk": 9307.09,
      "cost_dkk": 9388.0,
-     "pnl_dkk": -78.85,
-     "pnl_pct": -0.84,
+     "pnl_dkk": -80.92,
+     "pnl_pct": -0.86,
      "weight_pct": 9.34,
      "opened": "2026-12-02T20:30:20+00:00"
     },
@@ -72,25 +76,25 @@
      "ticker": "V",
      "name": "Visa",
      "shares": 3,
-     "price": 433.48,
+     "price": 433.13,
      "currency": "USD",
-     "value_dkk": 8965.48,
+     "value_dkk": 8957.44,
      "cost_dkk": 9038.0,
-     "pnl_dkk": -72.52,
-     "pnl_pct": -0.8,
-     "weight_pct": 9.0,
+     "pnl_dkk": -80.56,
+     "pnl_pct": -0.89,
+     "weight_pct": 8.99,
      "opened": "2026-12-02T20:30:20+00:00"
     },
     {
      "ticker": "BRK-B",
      "name": "Berkshire Hathaway",
      "shares": 2,
-     "price": 578.34,
+     "price": 578.02,
      "currency": "USD",
-     "value_dkk": 7974.37,
+     "value_dkk": 7969.24,
      "cost_dkk": 8037.75,
-     "pnl_dkk": -63.37,
-     "pnl_pct": -0.79,
+     "pnl_dkk": -68.5,
+     "pnl_pct": -0.85,
      "weight_pct": 8.0,
      "opened": "2026-12-02T20:30:20+00:00"
     }
@@ -159,6 +163,250 @@
    ]
   },
   {
+   "id": "kvalitet",
+   "name": "Kvalitet/værdi",
+   "description": "Køber lønsomme selskaber med lav gæld og vækst til en fornuftig pris (nøgletal). Handler sjældent.",
+   "created": "2026-12-02T20:42:05+00:00",
+   "value": 99784.69,
+   "cash": 72461.82,
+   "start_value": 100000.0,
+   "return_pct": -0.22,
+   "fees_total": 215.3,
+   "n_trades": 3,
+   "history": [
+    {
+     "t": "2026-12-02T20:42:05+00:00",
+     "v": 99784.69
+    }
+   ],
+   "positions": [
+    {
+     "ticker": "AVGO",
+     "name": "Broadcom",
+     "shares": 4,
+     "price": 342.42,
+     "currency": "USD",
+     "value_dkk": 9441.99,
+     "cost_dkk": 9514.59,
+     "pnl_dkk": -72.6,
+     "pnl_pct": -0.76,
+     "weight_pct": 9.46,
+     "opened": "2026-12-02T20:42:05+00:00"
+    },
+    {
+     "ticker": "XOM",
+     "name": "ExxonMobil",
+     "shares": 8,
+     "price": 162.68,
+     "currency": "USD",
+     "value_dkk": 8971.57,
+     "cost_dkk": 9043.0,
+     "pnl_dkk": -71.43,
+     "pnl_pct": -0.79,
+     "weight_pct": 8.99,
+     "opened": "2026-12-02T20:42:05+00:00"
+    },
+    {
+     "ticker": "META",
+     "name": "Meta",
+     "shares": 2,
+     "price": 646.21,
+     "currency": "USD",
+     "value_dkk": 8909.32,
+     "cost_dkk": 8980.59,
+     "pnl_dkk": -71.27,
+     "pnl_pct": -0.79,
+     "weight_pct": 8.93,
+     "opened": "2026-12-02T20:42:05+00:00"
+    }
+   ],
+   "trades": [
+    {
+     "time": "2026-12-02T20:42:05+00:00",
+     "ticker": "META",
+     "name": "Meta",
+     "side": "KØB",
+     "shares": 2,
+     "price": 646.205,
+     "currency": "USD",
+     "amount_dkk": 8909.32,
+     "fees_dkk": 71.27,
+     "reason": "Kvalitet: egenkapitalforrentning 32 %, overskudsgrad 31 %, gæld/egenkapital 0,42, omsætningsvækst +26 %. Pris: forventet P/E 18,2, frit cash flow 1,0 % af markedsværdien. Nr. 13 på kvalitet/værdi-ranglisten (kvalitet 81%, værdi 40%)."
+    },
+    {
+     "time": "2026-12-02T20:42:05+00:00",
+     "ticker": "AVGO",
+     "name": "Broadcom",
+     "side": "KØB",
+     "shares": 4,
+     "price": 342.42,
+     "currency": "USD",
+     "amount_dkk": 9441.99,
+     "fees_dkk": 72.6,
+     "reason": "Kvalitet: egenkapitalforrentning 44 %, overskudsgrad 43 %, gæld/egenkapital 0,60, omsætningsvækst +86 %. Pris: forventet P/E 17,7, frit cash flow 1,9 % af markedsværdien. Nr. 10 på kvalitet/værdi-ranglisten (kvalitet 84%, værdi 45%)."
+    },
+    {
+     "time": "2026-12-02T20:42:05+00:00",
+     "ticker": "XOM",
+     "name": "ExxonMobil",
+     "side": "KØB",
+     "shares": 8,
+     "price": 162.68,
+     "currency": "USD",
+     "amount_dkk": 8971.57,
+     "fees_dkk": 71.43,
+     "reason": "Kvalitet: egenkapitalforrentning 16 %, overskudsgrad 10 %, gæld/egenkapital 0,13, omsætningsvækst +33 %. Pris: forventet P/E 13,0, frit cash flow 4,3 % af markedsværdien. Nr. 8 på kvalitet/værdi-ranglisten (kvalitet 68%, værdi 74%)."
+    }
+   ]
+  },
+  {
+   "id": "eksperter",
+   "name": "Eksperter",
+   "description": "Følger analytikernes anbefalinger og kursmål, insiderhandler og nyhederne (læst af Claude).",
+   "created": "2026-12-02T20:42:05+00:00",
+   "value": 99639.97,
+   "cash": 53626.14,
+   "start_value": 100000.0,
+   "return_pct": -0.36,
+   "fees_total": 360.02,
+   "n_trades": 5,
+   "history": [
+    {
+     "t": "2026-12-02T20:42:05+00:00",
+     "v": 99639.97
+    }
+   ],
+   "positions": [
+    {
+     "ticker": "MSFT",
+     "name": "Microsoft",
+     "shares": 3,
+     "price": 477.22,
+     "currency": "USD",
+     "value_dkk": 9869.25,
+     "cost_dkk": 9942.92,
+     "pnl_dkk": -73.67,
+     "pnl_pct": -0.74,
+     "weight_pct": 9.9,
+     "opened": "2026-12-02T20:42:05+00:00"
+    },
+    {
+     "ticker": "UBER",
+     "name": "Uber",
+     "shares": 21,
+     "price": 66.32,
+     "currency": "USD",
+     "value_dkk": 9601.54,
+     "cost_dkk": 9674.54,
+     "pnl_dkk": -73.0,
+     "pnl_pct": -0.75,
+     "weight_pct": 9.64,
+     "opened": "2026-12-02T20:42:05+00:00"
+    },
+    {
+     "ticker": "AMD",
+     "name": "AMD",
+     "shares": 3,
+     "price": 463.7,
+     "currency": "USD",
+     "value_dkk": 9589.75,
+     "cost_dkk": 9662.72,
+     "pnl_dkk": -72.97,
+     "pnl_pct": -0.76,
+     "weight_pct": 9.62,
+     "opened": "2026-12-02T20:42:05+00:00"
+    },
+    {
+     "ticker": "META",
+     "name": "Meta",
+     "shares": 2,
+     "price": 646.21,
+     "currency": "USD",
+     "value_dkk": 8909.32,
+     "cost_dkk": 8980.59,
+     "pnl_dkk": -71.27,
+     "pnl_pct": -0.79,
+     "weight_pct": 8.94,
+     "opened": "2026-12-02T20:42:05+00:00"
+    },
+    {
+     "ticker": "GOOGL",
+     "name": "Alphabet",
+     "shares": 4,
+     "price": 291.72,
+     "currency": "USD",
+     "value_dkk": 8043.97,
+     "cost_dkk": 8113.08,
+     "pnl_dkk": -69.11,
+     "pnl_pct": -0.85,
+     "weight_pct": 8.07,
+     "opened": "2026-12-02T20:42:05+00:00"
+    }
+   ],
+   "trades": [
+    {
+     "time": "2026-12-02T20:42:05+00:00",
+     "ticker": "UBER",
+     "name": "Uber",
+     "side": "KØB",
+     "shares": 21,
+     "price": 66.325,
+     "currency": "USD",
+     "amount_dkk": 9601.54,
+     "fees_dkk": 73.0,
+     "reason": "46 analytikere anbefaler i snit \"køb\" (1,6 på skala 1–5), kursmål +48 % over kursen; insidere har netto købt. Nr. 11 på ekspert-ranglisten."
+    },
+    {
+     "time": "2026-12-02T20:42:05+00:00",
+     "ticker": "GOOGL",
+     "name": "Alphabet",
+     "side": "KØB",
+     "shares": 4,
+     "price": 291.72,
+     "currency": "USD",
+     "amount_dkk": 8043.97,
+     "fees_dkk": 69.11,
+     "reason": "54 analytikere anbefaler i snit \"stærkt køb\" (1,4 på skala 1–5), kursmål +35 % over kursen. Nr. 8 på ekspert-ranglisten."
+    },
+    {
+     "time": "2026-12-02T20:42:05+00:00",
+     "ticker": "MSFT",
+     "name": "Microsoft",
+     "side": "KØB",
+     "shares": 3,
+     "price": 477.22,
+     "currency": "USD",
+     "amount_dkk": 9869.25,
+     "fees_dkk": 73.67,
+     "reason": "54 analytikere anbefaler i snit \"stærkt køb\" (1,3 på skala 1–5), kursmål +33 % over kursen; insidere har netto købt. Nr. 7 på ekspert-ranglisten."
+    },
+    {
+     "time": "2026-12-02T20:42:05+00:00",
+     "ticker": "META",
+     "name": "Meta",
+     "side": "KØB",
+     "shares": 2,
+     "price": 646.205,
+     "currency": "USD",
+     "amount_dkk": 8909.32,
+     "fees_dkk": 71.27,
+     "reason": "58 analytikere anbefaler i snit \"stærkt køb\" (1,4 på skala 1–5), kursmål +31 % over kursen; netto 1 opjustering fra analytikere seneste 30 dage; insidere har netto købt. Nr. 4 på ekspert-ranglisten."
+    },
+    {
+     "time": "2026-12-02T20:42:05+00:00",
+     "ticker": "AMD",
+     "name": "AMD",
+     "side": "KØB",
+     "shares": 3,
+     "price": 463.705,
+     "currency": "USD",
+     "amount_dkk": 9589.75,
+     "fees_dkk": 72.97,
+     "reason": "49 analytikere anbefaler i snit \"stærkt køb\" (1,3 på skala 1–5), kursmål +39 % over kursen; netto 2 opjusteringer fra analytikere seneste 30 dage; insidere har netto købt. Nr. 2 på ekspert-ranglisten."
+    }
+   ]
+  },
+  {
    "id": "indeks",
    "name": "Indeks",
    "description": "Køber verdensindekset (MSCI World) og holder det. Sammenligningsgrundlag for de andre depoter.",
@@ -180,6 +428,10 @@
     },
     {
      "t": "2026-12-02T20:33:23+00:00",
+     "v": 100000.0
+    },
+    {
+     "t": "2026-12-02T20:42:05+00:00",
      "v": 100000.0
     }
    ],

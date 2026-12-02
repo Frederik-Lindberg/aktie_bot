@@ -1,0 +1,77 @@
+{
+ "id": "kvalitet",
+ "name": "Kvalitet/værdi",
+ "strategy": "QualityStrategy",
+ "description": "Køber lønsomme selskaber med lav gæld og vækst til en fornuftig pris (nøgletal). Handler sjældent.",
+ "created": "2026-12-02T20:42:05+00:00",
+ "cash": 72461.82133009691,
+ "start_value": 100000.0,
+ "positions": {
+  "XOM": {
+   "ticker": "XOM",
+   "shares": 8,
+   "cost_dkk": 9042.99618514577,
+   "opened": "2026-12-02T20:42:05+00:00",
+   "peak": 162.67999267578125
+  },
+  "AVGO": {
+   "ticker": "AVGO",
+   "shares": 4,
+   "cost_dkk": 9514.59021742904,
+   "opened": "2026-12-02T20:42:05+00:00",
+   "peak": 342.4200134277344
+  },
+  "META": {
+   "ticker": "META",
+   "shares": 2,
+   "cost_dkk": 8980.592267328273,
+   "opened": "2026-12-02T20:42:05+00:00",
+   "peak": 646.2050170898438
+  }
+ },
+ "trades": [
+  {
+   "time": "2026-12-02T20:42:05+00:00",
+   "ticker": "XOM",
+   "name": "ExxonMobil",
+   "side": "KØB",
+   "shares": 8,
+   "price": 162.68,
+   "currency": "USD",
+   "amount_dkk": 8971.57,
+   "fees_dkk": 71.43,
+   "reason": "Kvalitet: egenkapitalforrentning 16 %, overskudsgrad 10 %, gæld/egenkapital 0,13, omsætningsvækst +33 %. Pris: forventet P/E 13,0, frit cash flow 4,3 % af markedsværdien. Nr. 8 på kvalitet/værdi-ranglisten (kvalitet 68%, værdi 74%)."
+  },
+  {
+   "time": "2026-12-02T20:42:05+00:00",
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "side": "KØB",
+   "shares": 4,
+   "price": 342.42,
+   "currency": "USD",
+   "amount_dkk": 9441.99,
+   "fees_dkk": 72.6,
+   "reason": "Kvalitet: egenkapitalforrentning 44 %, overskudsgrad 43 %, gæld/egenkapital 0,60, omsætningsvækst +86 %. Pris: forventet P/E 17,7, frit cash flow 1,9 % af markedsværdien. Nr. 10 på kvalitet/værdi-ranglisten (kvalitet 84%, værdi 45%)."
+  },
+  {
+   "time": "2026-12-02T20:42:05+00:00",
+   "ticker": "META",
+   "name": "Meta",
+   "side": "KØB",
+   "shares": 2,
+   "price": 646.205,
+   "currency": "USD",
+   "amount_dkk": 8909.32,
+   "fees_dkk": 71.27,
+   "reason": "Kvalitet: egenkapitalforrentning 32 %, overskudsgrad 31 %, gæld/egenkapital 0,42, omsætningsvækst +26 %. Pris: forventet P/E 18,2, frit cash flow 1,0 % af markedsværdien. Nr. 13 på kvalitet/værdi-ranglisten (kvalitet 81%, værdi 40%)."
+  }
+ ],
+ "history": [
+  {
+   "time": "2026-12-02T20:42:05+00:00",
+   "value": 99784.69,
+   "cash": 72461.82
+  }
+ ]
+}

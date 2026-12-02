@@ -1,0 +1,115 @@
+{
+ "id": "eksperter",
+ "name": "Eksperter",
+ "strategy": "ExpertStrategy",
+ "description": "Følger analytikernes anbefalinger og kursmål, insiderhandler og nyhederne (læst af Claude).",
+ "created": "2026-12-02T20:42:05+00:00",
+ "cash": 53626.144774487635,
+ "start_value": 100000.0,
+ "positions": {
+  "AMD": {
+   "ticker": "AMD",
+   "shares": 3,
+   "cost_dkk": 9662.722648832172,
+   "opened": "2026-12-02T20:42:05+00:00",
+   "peak": 463.7049865722656
+  },
+  "META": {
+   "ticker": "META",
+   "shares": 2,
+   "cost_dkk": 8980.592267328273,
+   "opened": "2026-12-02T20:42:05+00:00",
+   "peak": 646.2050170898438
+  },
+  "MSFT": {
+   "ticker": "MSFT",
+   "shares": 3,
+   "cost_dkk": 9942.92149548558,
+   "opened": "2026-12-02T20:42:05+00:00",
+   "peak": 477.2200012207031
+  },
+  "GOOGL": {
+   "ticker": "GOOGL",
+   "shares": 4,
+   "cost_dkk": 8113.078854917255,
+   "opened": "2026-12-02T20:42:05+00:00",
+   "peak": 291.7200012207031
+  },
+  "UBER": {
+   "ticker": "UBER",
+   "shares": 21,
+   "cost_dkk": 9674.53995894907,
+   "opened": "2026-12-02T20:42:05+00:00",
+   "peak": 66.32499694824219
+  }
+ },
+ "trades": [
+  {
+   "time": "2026-12-02T20:42:05+00:00",
+   "ticker": "AMD",
+   "name": "AMD",
+   "side": "KØB",
+   "shares": 3,
+   "price": 463.705,
+   "currency": "USD",
+   "amount_dkk": 9589.75,
+   "fees_dkk": 72.97,
+   "reason": "49 analytikere anbefaler i snit \"stærkt køb\" (1,3 på skala 1–5), kursmål +39 % over kursen; netto 2 opjusteringer fra analytikere seneste 30 dage; insidere har netto købt. Nr. 2 på ekspert-ranglisten."
+  },
+  {
+   "time": "2026-12-02T20:42:05+00:00",
+   "ticker": "META",
+   "name": "Meta",
+   "side": "KØB",
+   "shares": 2,
+   "price": 646.205,
+   "currency": "USD",
+   "amount_dkk": 8909.32,
+   "fees_dkk": 71.27,
+   "reason": "58 analytikere anbefaler i snit \"stærkt køb\" (1,4 på skala 1–5), kursmål +31 % over kursen; netto 1 opjustering fra analytikere seneste 30 dage; insidere har netto købt. Nr. 4 på ekspert-ranglisten."
+  },
+  {
+   "time": "2026-12-02T20:42:05+00:00",
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "side": "KØB",
+   "shares": 3,
+   "price": 477.22,
+   "currency": "USD",
+   "amount_dkk": 9869.25,
+   "fees_dkk": 73.67,
+   "reason": "54 analytikere anbefaler i snit \"stærkt køb\" (1,3 på skala 1–5), kursmål +33 % over kursen; insidere har netto købt. Nr. 7 på ekspert-ranglisten."
+  },
+  {
+   "time": "2026-12-02T20:42:05+00:00",
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "side": "KØB",
+   "shares": 4,
+   "price": 291.72,
+   "currency": "USD",
+   "amount_dkk": 8043.97,
+   "fees_dkk": 69.11,
+   "reason": "54 analytikere anbefaler i snit \"stærkt køb\" (1,4 på skala 1–5), kursmål +35 % over kursen. Nr. 8 på ekspert-ranglisten."
+  },
+  {
+   "time": "2026-12-02T20:42:05+00:00",
+   "ticker": "UBER",
+   "name": "Uber",
+   "side": "KØB",
+   "shares": 21,
+   "price": 66.325,
+   "currency": "USD",
+   "amount_dkk": 9601.54,
+   "fees_dkk": 73.0,
+   "reason": "46 analytikere anbefaler i snit \"køb\" (1,6 på skala 1–5), kursmål +48 % over kursen; insidere har netto købt. Nr. 11 på ekspert-ranglisten."
+  }
+ ],
+ "history": [
+  {
+   "time": "2026-12-02T20:42:05+00:00",
+   "value": 99639.97,
+   "cash": 53626.14
+  }
+ ]
+}

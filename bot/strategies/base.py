@@ -13,6 +13,8 @@ class Context:
     prices: dict[str, float]        # seneste kurs i lokal valuta
     fx: dict[str, float]            # valuta -> DKK
     tradable: set[str]              # tickers hvis børs er åben og har frisk kurs nu
+    research: dict = field(default_factory=dict)  # nøgletal/analytikere pr. ticker (bot.research)
+    news: dict = field(default_factory=dict)      # nyhedsstemning pr. ticker (bot.news)
 
 
 @dataclass

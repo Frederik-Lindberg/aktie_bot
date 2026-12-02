@@ -1,3 +1,4 @@
 yfinance>=1.0
 pandas>=2.2
+anthropic>=2.16
 pytest>=8
