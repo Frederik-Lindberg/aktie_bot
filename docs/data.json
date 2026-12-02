@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T20:32:20+00:00",
+ "generated": "2026-12-02T20:33:23+00:00",
  "benchmark": "indeks",
  "tradable": 36,
  "depots": [
@@ -8,10 +8,10 @@
    "name": "Trend",
    "description": "Køber aktier i stærk og stabil optrend (momentum) og sælger, når trenden knækker.",
    "created": "2026-12-02T20:30:20+00:00",
-   "value": 99642.97,
+   "value": 99633.53,
    "cash": 53920.5,
    "start_value": 100000.0,
-   "return_pct": -0.36,
+   "return_pct": -0.37,
    "fees_total": 359.3,
    "n_trades": 5,
    "history": [
@@ -22,6 +22,10 @@
     {
      "t": "2026-12-02T20:32:20+00:00",
      "v": 99642.97
+    },
+    {
+     "t": "2026-12-02T20:33:23+00:00",
+     "v": 99633.53
     }
    ],
    "positions": [
@@ -29,12 +33,12 @@
      "ticker": "ABBV",
      "name": "AbbVie",
      "shares": 5,
-     "price": 286.26,
+     "price": 286.09,
      "currency": "USD",
-     "value_dkk": 9867.67,
+     "value_dkk": 9861.79,
      "cost_dkk": 9941.34,
-     "pnl_dkk": -73.67,
-     "pnl_pct": -0.74,
+     "pnl_dkk": -79.54,
+     "pnl_pct": -0.8,
      "weight_pct": 9.9,
      "opened": "2026-12-02T20:32:20+00:00"
     },
@@ -42,12 +46,12 @@
      "ticker": "PG",
      "name": "Procter & Gamble",
      "shares": 8,
-     "price": 174.11,
+     "price": 174.1,
      "currency": "USD",
-     "value_dkk": 9602.79,
+     "value_dkk": 9602.23,
      "cost_dkk": 9674.42,
-     "pnl_dkk": -71.63,
-     "pnl_pct": -0.74,
+     "pnl_dkk": -72.19,
+     "pnl_pct": -0.75,
      "weight_pct": 9.64,
      "opened": "2026-12-02T20:30:20+00:00"
     },
@@ -55,25 +59,25 @@
      "ticker": "MA",
      "name": "Mastercard",
      "shares": 2,
-     "price": 675.34,
+     "price": 675.15,
      "currency": "USD",
-     "value_dkk": 9311.79,
+     "value_dkk": 9309.16,
      "cost_dkk": 9388.0,
-     "pnl_dkk": -76.21,
-     "pnl_pct": -0.81,
-     "weight_pct": 9.35,
+     "pnl_dkk": -78.85,
+     "pnl_pct": -0.84,
+     "weight_pct": 9.34,
      "opened": "2026-12-02T20:30:20+00:00"
     },
     {
      "ticker": "V",
      "name": "Visa",
      "shares": 3,
-     "price": 433.53,
+     "price": 433.48,
      "currency": "USD",
-     "value_dkk": 8966.53,
+     "value_dkk": 8965.48,
      "cost_dkk": 9038.0,
-     "pnl_dkk": -71.47,
-     "pnl_pct": -0.79,
+     "pnl_dkk": -72.52,
+     "pnl_pct": -0.8,
      "weight_pct": 9.0,
      "opened": "2026-12-02T20:30:20+00:00"
     },
@@ -81,12 +85,12 @@
      "ticker": "BRK-B",
      "name": "Berkshire Hathaway",
      "shares": 2,
-     "price": 578.29,
+     "price": 578.34,
      "currency": "USD",
-     "value_dkk": 7973.69,
+     "value_dkk": 7974.37,
      "cost_dkk": 8037.75,
-     "pnl_dkk": -64.05,
-     "pnl_pct": -0.8,
+     "pnl_dkk": -63.37,
+     "pnl_pct": -0.79,
      "weight_pct": 8.0,
      "opened": "2026-12-02T20:30:20+00:00"
     }
@@ -172,6 +176,10 @@
     },
     {
      "t": "2026-12-02T20:32:20+00:00",
+     "v": 100000.0
+    },
+    {
+     "t": "2026-12-02T20:33:23+00:00",
      "v": 100000.0
     }
    ],
