@@ -4,7 +4,7 @@
  "strategy": "TrendStrategy",
  "description": "Køber aktier i stærk og stabil optrend (momentum) og sælger, når trenden knækker.",
  "created": "2026-12-02T20:30:20+00:00",
- "cash": 63861.83408318587,
+ "cash": 53920.496332413764,
  "start_value": 100000.0,
  "positions": {
   "MA": {
@@ -19,21 +19,28 @@
    "shares": 3,
    "cost_dkk": 9037.99724453197,
    "opened": "2026-12-02T20:30:20+00:00",
-   "peak": 433.5199890136719
+   "peak": 433.5299987792969
   },
   "BRK-B": {
    "ticker": "BRK-B",
    "shares": 2,
    "cost_dkk": 8037.7452567968,
    "opened": "2026-12-02T20:30:20+00:00",
-   "peak": 577.9199829101562
+   "peak": 578.2899780273438
   },
   "PG": {
    "ticker": "PG",
    "shares": 8,
    "cost_dkk": 9674.421027514201,
    "opened": "2026-12-02T20:30:20+00:00",
-   "peak": 174.0800018310547
+   "peak": 174.11000061035156
+  },
+  "ABBV": {
+   "ticker": "ABBV",
+   "shares": 5,
+   "cost_dkk": 9941.337750772109,
+   "opened": "2026-12-02T20:32:20+00:00",
+   "peak": 286.260009765625
   }
  },
  "trades": [
@@ -84,6 +91,18 @@
    "amount_dkk": 9601.42,
    "fees_dkk": 73.0,
    "reason": "Stærk optrend: +25,9 % på 6 mdr. og +18,7 % på 3 mdr., kurs over 50- og 200-dages gennemsnit. Nr. 9 på momentum-ranglisten."
+  },
+  {
+   "time": "2026-12-02T20:32:20+00:00",
+   "ticker": "ABBV",
+   "name": "AbbVie",
+   "side": "KØB",
+   "shares": 5,
+   "price": 286.26,
+   "currency": "USD",
+   "amount_dkk": 9867.67,
+   "fees_dkk": 73.67,
+   "reason": "Stærk optrend: +33,6 % på 6 mdr. og +10,0 % på 3 mdr., kurs over 50- og 200-dages gennemsnit. Nr. 10 på momentum-ranglisten."
   }
  ],
  "history": [
@@ -91,6 +110,11 @@
    "time": "2026-12-02T20:30:20+00:00",
    "value": 99714.37,
    "cash": 63861.83
+  },
+  {
+   "time": "2026-12-02T20:32:20+00:00",
+   "value": 99642.97,
+   "cash": 53920.5
   }
  ]
 }
