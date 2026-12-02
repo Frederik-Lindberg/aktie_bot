@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Investeringsbot</title>
+<meta name="application-name" content="Aktiebot">
+<meta name="apple-mobile-web-app-title" content="Aktiebot">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#f9f9f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0b0b" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
 :root {
   color-scheme: light;
@@ -109,14 +117,20 @@ const key = id => { const k = el("span", { class: "key" + (id === "indeks" ? " d
 
 let DATA, selected;
 
-fetch("data.json?" + Date.now()).then(r => r.json()).then(d => {
-  DATA = d;
-  document.getElementById("updated").textContent =
-    `Sidst opdateret ${when(d.generated)} · ${d.depots.length} depoter · starter med 100.000 kr. hver`;
-  const ranked = [...d.depots].sort((a, b) => b.return_pct - a.return_pct);
-  selected = ranked.find(x => x.id !== d.benchmark)?.id || ranked[0].id;
-  renderCards(ranked); renderChart(); renderDepot();
-}).catch(() => { document.getElementById("updated").textContent = "Kunne ikke hente data.json"; });
+function load() {
+  fetch("data.json?" + Date.now(), { cache: "no-store" }).then(r => r.json()).then(d => {
+    if (DATA && DATA.generated === d.generated) return;  // intet nyt
+    DATA = d;
+    document.getElementById("updated").textContent =
+      `Sidst opdateret ${when(d.generated)} · ${d.depots.length} depoter · starter med 100.000 kr. hver`;
+    const ranked = [...d.depots].sort((a, b) => b.return_pct - a.return_pct);
+    if (!d.depots.some(x => x.id === selected)) selected = ranked.find(x => x.id !== d.benchmark)?.id || ranked[0].id;
+    renderCards(ranked); renderChart(); renderDepot();
+  }).catch(() => { if (!DATA) document.getElementById("updated").textContent = "Kunne ikke hente data – tjek internetforbindelsen."; });
+}
+load();
+setInterval(load, 5 * 60 * 1000);  // hent nye tal hvert 5. minut, mens appen står åben
+document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
 
 function renderCards(ranked) {
   const bench = DATA.depots.find(x => x.id === DATA.benchmark);

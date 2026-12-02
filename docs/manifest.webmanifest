@@ -1,0 +1,16 @@
+{
+  "name": "Aktiebot",
+  "short_name": "Aktiebot",
+  "description": "Investeringsbot med papirpenge: fire depoter med hver sin strategi.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0b0b",
+  "theme_color": "#0b0b0b",
+  "lang": "da",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-1024.png", "sizes": "1024x1024", "type": "image/png" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
