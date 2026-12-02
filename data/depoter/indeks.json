@@ -1,0 +1,18 @@
+{
+ "id": "indeks",
+ "name": "Indeks",
+ "strategy": "IndexStrategy",
+ "description": "Køber verdensindekset (MSCI World) og holder det. Sammenligningsgrundlag for de andre depoter.",
+ "created": "2026-12-02T20:30:20+00:00",
+ "cash": 100000.0,
+ "start_value": 100000.0,
+ "positions": {},
+ "trades": [],
+ "history": [
+  {
+   "time": "2026-12-02T20:30:20+00:00",
+   "value": 100000.0,
+   "cash": 100000.0
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Investeringsbot</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f9; --surface-1: #ffffff; --text-primary: #191919; --text-secondary: #666666;
+  --grid: #e7e7e7; --axis: #c2c2c2; --border: rgba(11,11,11,0.10);
+  --up: #006c10; --down: #dc3c3d;
+  --s-trend: #257de0; --s-kvalitet: #f47230; --s-eksperter: #00b894; --s-kombi: #f2a600;
+  --s-leg: #ee7fac; --s-indeks: #666666;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #0b0b0b; --surface-1: #191919; --text-primary: #efefef; --text-secondary: #9c9c9c;
+    --grid: #303030; --axis: #474747; --border: rgba(255,255,255,0.10);
+    --up: #53c556; --down: #eb6263;
+    --s-trend: #338ced; --s-kvalitet: #e76624; --s-eksperter: #00a888; --s-kombi: #d28e05;
+    --s-leg: #e24d8b; --s-indeks: #9c9c9c;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--text-primary);
+  font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 1100px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { font-size: 26px; margin: 0; }
+h2 { font-size: 18px; margin: 32px 0 12px; }
+.sub { color: var(--text-secondary); font-size: 13px; }
+.badge { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 999px;
+  border: 1px solid var(--border); color: var(--text-secondary); margin-left: 8px; vertical-align: middle; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px;
+  cursor: pointer; text-align: left; color: inherit; font: inherit; width: 100%; }
+.card[aria-pressed="true"] { outline: 2px solid var(--text-primary); outline-offset: -1px; }
+.card .top { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+.key { width: 14px; height: 3px; border-radius: 2px; display: inline-block; flex: none; }
+.key.dash { background: repeating-linear-gradient(90deg, var(--s-indeks) 0 4px, transparent 4px 7px) !important; }
+.rank { color: var(--text-secondary); font-weight: 400; margin-left: auto; font-size: 13px; }
+.big { font-size: 24px; font-weight: 650; margin: 6px 0 2px; font-variant-numeric: tabular-nums; }
+.row { display: flex; justify-content: space-between; font-size: 13px; color: var(--text-secondary);
+  font-variant-numeric: tabular-nums; }
+.up { color: var(--up); } .down { color: var(--down); }
+.panel { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: var(--text-secondary); margin-bottom: 8px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+#chart { position: relative; }
+#chart svg { display: block; width: 100%; height: 300px; overflow: visible; }
+#chart text { fill: var(--text-secondary); font-size: 11px; }
+.tip { position: absolute; pointer-events: none; background: var(--surface-1); border: 1px solid var(--border);
+  border-radius: 8px; padding: 8px 10px; font-size: 12px; box-shadow: 0 4px 16px rgba(0,0,0,.12);
+  display: none; white-space: nowrap; z-index: 2; }
+.tip .when { color: var(--text-secondary); margin-bottom: 4px; }
+.tip div.l { display: flex; align-items: center; gap: 6px; }
+.tip b { font-variant-numeric: tabular-nums; min-width: 58px; display: inline-block; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th { text-align: left; color: var(--text-secondary); font-weight: 500; border-bottom: 1px solid var(--axis); padding: 6px 8px; }
+td { border-bottom: 1px solid var(--grid); padding: 7px 8px; vertical-align: top; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.why { color: var(--text-secondary); }
+.side { font-weight: 600; font-size: 12px; }
+.empty { color: var(--text-secondary); padding: 12px 0; }
+.scroll { overflow-x: auto; }
+details { margin-top: 10px; font-size: 13px; color: var(--text-secondary); }
+footer { margin-top: 40px; font-size: 12px; color: var(--text-secondary); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Investeringsbot <span class="badge">Papirpenge – ingen rigtige handler</span></h1>
+  <div class="sub" id="updated">Henter data…</div>
+
+  <h2>Rangliste</h2>
+  <div class="cards" id="cards"></div>
+
+  <h2>Afkast siden start</h2>
+  <div class="panel">
+    <div class="legend" id="legend"></div>
+    <div id="chart"><div class="tip" id="tip"></div></div>
+    <details><summary>Vis som tabel</summary><div class="scroll" id="histTable"></div></details>
+  </div>
+
+  <h2 id="depotTitle">Beholdning</h2>
+  <div class="panel scroll" id="holdings"></div>
+
+  <h2>Seneste handler</h2>
+  <div class="panel scroll" id="trades"></div>
+
+  <footer>Kurser fra Yahoo Finance, ca. 15 min forsinkede. Kurtage og valutaspread er trukket som hos en typisk dansk netbank.
+    Det er et spil til at lære, ikke investeringsrådgivning.</footer>
+</main>
+
+<script>
+const kr = (v, d = 0) => v.toLocaleString("da-DK", { minimumFractionDigits: d, maximumFractionDigits: d }) + " kr.";
+const pct = (v, d = 1) => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toLocaleString("da-DK", { minimumFractionDigits: d, maximumFractionDigits: d }) + " %";
+const cls = v => v > 0 ? "up" : v < 0 ? "down" : "";
+const when = iso => new Date(iso).toLocaleString("da-DK", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Copenhagen" });
+const color = id => `var(--s-${id}, var(--s-indeks))`;
+function el(tag, attrs = {}, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) k === "class" ? e.className = v : e.setAttribute(k, v);
+  for (const k of kids) e.append(k instanceof Node ? k : document.createTextNode(k));
+  return e;
+}
+const key = id => { const k = el("span", { class: "key" + (id === "indeks" ? " dash" : "") }); k.style.background = color(id); return k; };
+
+let DATA, selected;
+
+fetch("data.json?" + Date.now()).then(r => r.json()).then(d => {
+  DATA = d;
+  document.getElementById("updated").textContent =
+    `Sidst opdateret ${when(d.generated)} · ${d.depots.length} depoter · starter med 100.000 kr. hver`;
+  const ranked = [...d.depots].sort((a, b) => b.return_pct - a.return_pct);
+  selected = ranked.find(x => x.id !== d.benchmark)?.id || ranked[0].id;
+  renderCards(ranked); renderChart(); renderDepot();
+}).catch(() => { document.getElementById("updated").textContent = "Kunne ikke hente data.json"; });
+
+function renderCards(ranked) {
+  const bench = DATA.depots.find(x => x.id === DATA.benchmark);
+  const box = document.getElementById("cards"); box.replaceChildren();
+  ranked.forEach((d, i) => {
+    const vs = bench && d.id !== bench.id ? d.return_pct - bench.return_pct : null;
+    const card = el("button", { class: "card", "aria-pressed": String(d.id === selected) },
+      el("div", { class: "top" }, key(d.id), d.name, el("span", { class: "rank" }, `nr. ${i + 1}`)),
+      el("div", { class: "big" }, kr(d.value)),
+      el("div", { class: "row" }, el("span", {}, "Afkast"), el("span", { class: cls(d.return_pct) }, pct(d.return_pct, 2))),
+      el("div", { class: "row" }, el("span", {}, "Ift. indeks"),
+        vs === null ? el("span", {}, "—") : el("span", { class: cls(vs) }, pct(vs, 2).replace(" %", " %-point"))),
+      el("div", { class: "row" }, el("span", {}, "Kontanter"), el("span", {}, kr(d.cash))),
+      el("div", { class: "row" }, el("span", {}, `${d.n_trades} handler, omkostninger`), el("span", {}, kr(d.fees_total))));
+    card.title = d.description;
+    card.onclick = () => { selected = d.id; renderCards(ranked); renderDepot(); };
+    box.append(card);
+  });
+}
+
+function renderChart() {
+  const series = DATA.depots.map(d => ({ id: d.id, name: d.name,
+    pts: d.history.map(h => ({ t: new Date(h.t).getTime(), r: (h.v / d.start_value - 1) * 100 })) }));
+  const legend = document.getElementById("legend"); legend.replaceChildren();
+  series.forEach(s => legend.append(el("span", {}, key(s.id), s.name)));
+
+  const all = series.flatMap(s => s.pts);
+  const box = document.getElementById("chart");
+  box.querySelector("svg")?.remove();
+  const W = box.clientWidth || 800, H = 300, m = { l: 44, r: 90, t: 10, b: 26 };
+  let t0 = Math.min(...all.map(p => p.t)), t1 = Math.max(...all.map(p => p.t));
+  if (t1 - t0 < 3600e3) { t0 -= 12 * 3600e3; t1 += 12 * 3600e3; }
+  let lo = Math.min(0, ...all.map(p => p.r)), hi = Math.max(0, ...all.map(p => p.r));
+  const pad = Math.max((hi - lo) * 0.1, 0.5); lo -= pad; hi += pad;
+  const x = t => m.l + (t - t0) / (t1 - t0) * (W - m.l - m.r);
+  const y = r => m.t + (hi - r) / (hi - lo) * (H - m.t - m.b);
+  const NS = "http://www.w3.org/2000/svg";
+  const s = (tag, a) => { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); return e; };
+  const svg = s("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Afkast i procent over tid for hvert depot" });
+
+  const step = niceStep((hi - lo) / 5);
+  for (let k = Math.ceil(lo / step); k * step <= hi; k++) {
+    const v = Math.abs(k) < 1e-9 ? 0 : +(k * step).toFixed(6);
+    svg.append(s("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: Math.abs(v) < 1e-9 ? "var(--axis)" : "var(--grid)", "stroke-width": 1 }));
+    const t = s("text", { x: m.l - 6, y: y(v) + 4, "text-anchor": "end" }); t.textContent = pct(v, step < 1 ? 1 : 0); svg.append(t);
+  }
+  const days = (t1 - t0) / 864e5, nTicks = Math.min(6, Math.max(2, Math.floor((W - m.l - m.r) / 110)));
+  for (let i = 0; i <= nTicks; i++) {
+    const tt = t0 + (t1 - t0) * i / nTicks;
+    const t = s("text", { x: x(tt), y: H - 6, "text-anchor": "middle" });
+    t.textContent = new Date(tt).toLocaleString("da-DK", days < 3 ? { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Copenhagen" } : { day: "numeric", month: "short", timeZone: "Europe/Copenhagen" });
+    svg.append(t);
+  }
+  const labels = [];
+  for (const sr of series) {
+    if (!sr.pts.length) continue;
+    const d = sr.pts.map((p, i) => `${i ? "L" : "M"}${x(p.t).toFixed(1)},${y(p.r).toFixed(1)}`).join("");
+    svg.append(s("path", { d, fill: "none", stroke: color(sr.id), "stroke-width": 2, "stroke-linejoin": "round",
+      "stroke-dasharray": sr.id === "indeks" ? "5 4" : "none" }));
+    const last = sr.pts.at(-1);
+    svg.append(s("circle", { cx: x(last.t), cy: y(last.r), r: 4, fill: color(sr.id), stroke: "var(--surface-1)", "stroke-width": 2 }));
+    labels.push({ y: y(last.r), x: x(last.t), text: `${sr.name} ${pct(last.r)}` });
+  }
+  if (series.length <= 4) {  // direkte etiketter, skubbet fra hinanden
+    labels.sort((a, b) => a.y - b.y);
+    for (let i = 1; i < labels.length; i++) labels[i].y = Math.max(labels[i].y, labels[i - 1].y + 14);
+    for (const l of labels) { const t = s("text", { x: l.x + 8, y: l.y + 4 }); t.textContent = l.text; t.style.fill = "var(--text-primary)"; svg.append(t); }
+  }
+  const cross = s("line", { y1: m.t, y2: H - m.b, stroke: "var(--axis)", "stroke-width": 1, visibility: "hidden" });
+  svg.append(cross);
+  const hit = s("rect", { x: m.l, y: 0, width: W - m.l - m.r, height: H, fill: "transparent" });
+  svg.append(hit);
+  box.prepend(svg);
+
+  const tip = document.getElementById("tip");
+  const times = [...new Set(all.map(p => p.t))].sort((a, b) => a - b);
+  hit.addEventListener("pointermove", ev => {
+    const r = svg.getBoundingClientRect(), px = (ev.clientX - r.left) * W / r.width;
+    const t = times.reduce((a, b) => Math.abs(x(b) - px) < Math.abs(x(a) - px) ? b : a);
+    cross.setAttribute("x1", x(t)); cross.setAttribute("x2", x(t)); cross.setAttribute("visibility", "visible");
+    tip.replaceChildren(el("div", { class: "when" }, when(new Date(t).toISOString())));
+    series.map(sr => ({ sr, p: [...sr.pts].reverse().find(p => p.t <= t) })).filter(o => o.p)
+      .sort((a, b) => b.p.r - a.p.r)
+      .forEach(({ sr, p }) => tip.append(el("div", { class: "l" }, key(sr.id), el("b", {}, pct(p.r, 2)), sr.name)));
+    tip.style.display = "block";
+    const left = x(t) / W * r.width;
+    tip.style.left = (left + 12 + tip.offsetWidth > r.width ? left - tip.offsetWidth - 12 : left + 12) + "px";
+    tip.style.top = "8px";
+  });
+  hit.addEventListener("pointerleave", () => { tip.style.display = "none"; cross.setAttribute("visibility", "hidden"); });
+
+  const rows = times.slice(-60).reverse().map(t => el("tr", {}, el("td", {}, when(new Date(t).toISOString())),
+    ...series.map(sr => { const p = [...sr.pts].reverse().find(q => q.t <= t); return el("td", { class: "n" }, p ? pct(p.r, 2) : "—"); })));
+  document.getElementById("histTable").replaceChildren(el("table", {},
+    el("thead", {}, el("tr", {}, el("th", {}, "Tidspunkt"), ...series.map(sr => el("th", { class: "n" }, sr.name)))),
+    el("tbody", {}, ...rows)));
+}
+function niceStep(raw) { const p = 10 ** Math.floor(Math.log10(raw)), f = raw / p; return (f < 1.5 ? 1 : f < 3.5 ? 2 : f < 7.5 ? 5 : 10) * p; }
+window.addEventListener("resize", () => DATA && renderChart());
+
+function renderDepot() {
+  const d = DATA.depots.find(x => x.id === selected);
+  document.getElementById("depotTitle").replaceChildren(`Beholdning – ${d.name}`);
+  const h = document.getElementById("holdings");
+  const intro = el("div", { class: "sub" }, d.description);
+  intro.style.marginBottom = "10px";
+  if (!d.positions.length) { h.replaceChildren(intro, el("div", { class: "empty" }, "Ingen aktier endnu. Hele beløbet står som kontanter.")); }
+  else h.replaceChildren(intro, el("table", {},
+    el("thead", {}, el("tr", {}, ...["Aktie", "Antal", "Kurs", "Værdi", "Andel", "Gevinst/tab", "Købt"].map((t, i) => el("th", { class: i && i < 6 ? "n" : "" }, t)))),
+    el("tbody", {}, ...d.positions.map(p => el("tr", {},
+      el("td", {}, el("div", {}, p.name), el("div", { class: "sub" }, p.ticker)),
+      el("td", { class: "n" }, String(p.shares)),
+      el("td", { class: "n" }, `${p.price.toLocaleString("da-DK", { maximumFractionDigits: 2 })} ${p.currency}`),
+      el("td", { class: "n" }, kr(p.value_dkk)),
+      el("td", { class: "n" }, pct(p.weight_pct).replace("+", "")),
+      el("td", { class: "n " + cls(p.pnl_dkk) }, `${pct(p.pnl_pct)} (${kr(p.pnl_dkk)})`),
+      el("td", {}, when(p.opened)))))));
+
+  const tr = document.getElementById("trades");
+  if (!d.trades.length) { tr.replaceChildren(el("div", { class: "empty" }, "Ingen handler endnu.")); return; }
+  tr.replaceChildren(el("table", {},
+    el("thead", {}, el("tr", {}, ...["Tid", "Handel", "Aktie", "Beløb", "Resultat", "Begrundelse"].map((t, i) => el("th", { class: i === 3 || i === 4 ? "n" : "" }, t)))),
+    el("tbody", {}, ...d.trades.map(t => el("tr", {},
+      el("td", {}, when(t.time)),
+      el("td", { class: "side" }, `${t.side} ${t.shares} stk.`),
+      el("td", {}, el("div", {}, t.name), el("div", { class: "sub" }, `${t.price.toLocaleString("da-DK")} ${t.currency}`)),
+      el("td", { class: "n" }, el("div", {}, kr(t.amount_dkk)), el("div", { class: "sub" }, `omk. ${kr(t.fees_dkk)}`)),
+      el("td", { class: "n " + (t.pnl_dkk != null ? cls(t.pnl_dkk) : "") }, t.pnl_dkk != null ? `${pct(t.pnl_pct)} (${kr(t.pnl_dkk)})` : "—"),
+      el("td", { class: "why" }, t.reason))))));
+}
+</script>
+</body>
+</html>

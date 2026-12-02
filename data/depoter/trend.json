@@ -1,0 +1,96 @@
+{
+ "id": "trend",
+ "name": "Trend",
+ "strategy": "TrendStrategy",
+ "description": "Køber aktier i stærk og stabil optrend (momentum) og sælger, når trenden knækker.",
+ "created": "2026-12-02T20:30:20+00:00",
+ "cash": 63861.83408318587,
+ "start_value": 100000.0,
+ "positions": {
+  "MA": {
+   "ticker": "MA",
+   "shares": 2,
+   "cost_dkk": 9388.002387971144,
+   "opened": "2026-12-02T20:30:20+00:00",
+   "peak": 675.5999755859375
+  },
+  "V": {
+   "ticker": "V",
+   "shares": 3,
+   "cost_dkk": 9037.99724453197,
+   "opened": "2026-12-02T20:30:20+00:00",
+   "peak": 433.5199890136719
+  },
+  "BRK-B": {
+   "ticker": "BRK-B",
+   "shares": 2,
+   "cost_dkk": 8037.7452567968,
+   "opened": "2026-12-02T20:30:20+00:00",
+   "peak": 577.9199829101562
+  },
+  "PG": {
+   "ticker": "PG",
+   "shares": 8,
+   "cost_dkk": 9674.421027514201,
+   "opened": "2026-12-02T20:30:20+00:00",
+   "peak": 174.0800018310547
+  }
+ },
+ "trades": [
+  {
+   "time": "2026-12-02T20:30:20+00:00",
+   "ticker": "MA",
+   "name": "Mastercard",
+   "side": "KØB",
+   "shares": 2,
+   "price": 675.6,
+   "currency": "USD",
+   "amount_dkk": 9315.71,
+   "fees_dkk": 72.29,
+   "reason": "Stærk optrend: +43,7 % på 6 mdr. og +15,0 % på 3 mdr., kurs over 50- og 200-dages gennemsnit. Nr. 4 på momentum-ranglisten."
+  },
+  {
+   "time": "2026-12-02T20:30:20+00:00",
+   "ticker": "V",
+   "name": "Visa",
+   "side": "KØB",
+   "shares": 3,
+   "price": 433.52,
+   "currency": "USD",
+   "amount_dkk": 8966.58,
+   "fees_dkk": 71.42,
+   "reason": "Stærk optrend: +39,3 % på 6 mdr. og +14,8 % på 3 mdr., kurs over 50- og 200-dages gennemsnit. Nr. 6 på momentum-ranglisten."
+  },
+  {
+   "time": "2026-12-02T20:30:20+00:00",
+   "ticker": "BRK-B",
+   "name": "Berkshire Hathaway",
+   "side": "KØB",
+   "shares": 2,
+   "price": 577.92,
+   "currency": "USD",
+   "amount_dkk": 7968.82,
+   "fees_dkk": 68.92,
+   "reason": "Stærk optrend: +21,6 % på 6 mdr. og +14,4 % på 3 mdr., kurs over 50- og 200-dages gennemsnit. Nr. 7 på momentum-ranglisten."
+  },
+  {
+   "time": "2026-12-02T20:30:20+00:00",
+   "ticker": "PG",
+   "name": "Procter & Gamble",
+   "side": "KØB",
+   "shares": 8,
+   "price": 174.08,
+   "currency": "USD",
+   "amount_dkk": 9601.42,
+   "fees_dkk": 73.0,
+   "reason": "Stærk optrend: +25,9 % på 6 mdr. og +18,7 % på 3 mdr., kurs over 50- og 200-dages gennemsnit. Nr. 9 på momentum-ranglisten."
+  }
+ ],
+ "history": [
+  {
+   "time": "2026-12-02T20:30:20+00:00",
+   "value": 99714.37,
+   "cash": 63861.83
+  }
+ ]
+}
