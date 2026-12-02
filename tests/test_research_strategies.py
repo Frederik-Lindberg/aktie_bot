@@ -90,3 +90,36 @@ def test_news_uses_claude_once_per_day(monkeypatch, tmp_path):
     assert news.load(["AAPL", "MSFT"], NOW)["AAPL"]["score"] == 0.5
     assert news.load(["AAPL", "MSFT"], NOW + timedelta(hours=3))["MSFT"]["summary"] == "God nyhed"
     assert len(calls) == 1
+
+
+def wiggle(level, amp, n=260, seed=0):
+    rng = np.random.default_rng(seed)
+    return level * np.exp(np.cumsum(rng.normal(0.0005, amp, n)))
+
+
+def test_expensive_stock_does_not_block_slot():
+    # RMS.PA: én aktie koster ~15.000 kr. > 10 % af depotet -> springes over, næste kandidat købes
+    ctx = make_ctx({"RMS.PA": np.full(260, 2000.0), "AAPL": FLAT})
+    ctx.research = {"RMS.PA": research(roe=0.5, margin=0.4, pe_fwd=10, fcf_yield=0.1),
+                    "AAPL": research()}
+    orders = QualityStrategy(max_positions=1, vol_sizing=False).decide(new_depot(), ctx)
+    assert [o.ticker for o in orders] == ["AAPL"]
+
+
+def test_trend_skips_expensive_stock():
+    from bot.strategies.trend import TrendStrategy
+    up = np.linspace(100, 200, 260) * (1 + 0.005 * np.sin(np.arange(260)))
+    ctx = make_ctx({"RMS.PA": up * 15, "AAPL": up * 0.99})
+    orders = TrendStrategy(max_positions=1).decide(new_depot(), ctx)
+    assert [o.ticker for o in orders] == ["AAPL"]
+
+
+def test_vol_sizing_gives_calm_stock_more():
+    calm, wild = wiggle(100, 0.005, seed=1), wiggle(100, 0.03, seed=2)
+    ctx = make_ctx({"KO": calm, "AMD": wild, "PG": wiggle(100, 0.012, seed=3)})
+    s = QualityStrategy()
+    w_calm, w_wild = s.target_weight("KO", ctx), s.target_weight("AMD", ctx)
+    assert w_calm == pytest.approx(0.14) and w_wild == pytest.approx(0.06)
+    ctx.research = {"KO": research(roe=0.4, margin=0.3), "AMD": research(), "PG": research()}
+    buy_ko = next(o for o in s.decide(new_depot(), ctx) if o.ticker == "KO")
+    assert buy_ko.budget_dkk == pytest.approx(14_000) and "roligere end gennemsnittet" in buy_ko.reason

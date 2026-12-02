@@ -17,7 +17,7 @@ from datetime import datetime, timedelta
 import pandas as pd
 
 from .. import config
-from ..portfolio import price_dkk
+from ..portfolio import affordable, price_dkk
 from .base import Order, Strategy
 
 DEFAULTS = dict(
@@ -97,7 +97,9 @@ class TrendStrategy(Strategy):
                          if tr["side"] == "SALG" and datetime.fromisoformat(tr["time"]) > cutoff}
         candidates = [t for t in by_score
                       if t not in depot.positions and t not in recently_sold
-                      and ind[t]["price"] > ind[t]["sma50"] > ind[t]["sma200"] and ind[t]["r126"] > 0]
+                      and ind[t]["price"] > ind[t]["sma50"] > ind[t]["sma200"] and ind[t]["r126"] > 0
+                      # For dyre aktier (én aktie koster mere end budgettet) springes over, så pladsen går videre.
+                      and affordable(t, ctx.prices, ctx.fx, total * p["weight"])]
         # De bedste kandidater globalt får pladserne; er deres børs lukket, venter pengene til den åbner.
         for t in candidates[:free]:
             if t not in ctx.tradable:

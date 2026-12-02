@@ -64,6 +64,12 @@ def fees_dkk(ticker: str, amount_dkk: float) -> float:
     return max(config.FEE_FOREIGN_MIN, amount_dkk * config.FEE_FOREIGN_PCT) + amount_dkk * config.FX_SPREAD_PCT
 
 
+def affordable(ticker: str, prices: dict, fx: dict, budget_dkk: float) -> bool:
+    """Kan der købes mindst én hel aktie (inkl. kurtage) inden for budgettet?"""
+    unit = price_dkk(ticker, prices, fx)
+    return unit > 0 and unit + fees_dkk(ticker, unit) <= budget_dkk
+
+
 def shares_for_budget(ticker: str, unit_dkk: float, budget_dkk: float) -> int:
     """Flest hele aktier der kan købes, så pris + omkostninger <= budget."""
     if unit_dkk <= 0:

@@ -18,12 +18,13 @@ from datetime import datetime, timedelta
 import pandas as pd
 
 from .. import config
-from ..portfolio import price_dkk
+from ..portfolio import affordable, price_dkk
 from .base import Order, Strategy
 
 RANKED_DEFAULTS = dict(
     max_positions=10, weight=0.10, max_weight=0.20, trailing_stop=0.20,
     drop_rank=30, min_hold_days=20, cooldown_days=10,
+    vol_sizing=True, min_target=0.06, max_target=0.14,
 )
 
 
@@ -43,6 +44,15 @@ def percentile_ranks(values: dict[str, float | None], higher_is_better=True) -> 
         r = s.rank(pct=True, ascending=higher_is_better)
         out.update(r.to_dict())
     return out
+
+
+def volatility(closes: pd.Series, days: int = 63) -> float | None:
+    """Årligt udsving (standardafvigelse af daglige afkast seneste ~3 mdr.)."""
+    r = closes.dropna().pct_change().dropna().iloc[-days:]
+    if len(r) < 40:
+        return None
+    v = float(r.std()) * math.sqrt(252)
+    return v if v > 0 else None
 
 
 def momentum(closes: pd.Series) -> dict | None:
@@ -105,9 +115,10 @@ class RankedStrategy(Strategy):
                 continue
             weight = price_dkk(t, ctx.prices, ctx.fx) * pos.shares / total
             if weight > p["max_weight"]:
-                excess = pos.shares - math.floor(pos.shares * p["weight"] / weight)
+                target = self.target_weight(t, ctx)
+                excess = pos.shares - math.floor(pos.shares * target / weight)
                 orders.append(Order(t, "SELL", f"Gevinsthjemtagning: aktien fylder {weight:.0%} af depotet, "
-                                    f"skæres ned til ca. {p['weight']:.0%}.", shares=excess))
+                                    f"skæres ned til ca. {target:.0%}.", shares=excess))
 
         free = p["max_positions"] - (len(depot.positions) - len(selling))
         if free <= 0:
@@ -116,9 +127,37 @@ class RankedStrategy(Strategy):
         recently_sold = {tr["ticker"] for tr in depot.trades
                          if tr["side"] == "SALG" and datetime.fromisoformat(tr["time"]) > cutoff}
         candidates = [t for t in ranked if t not in depot.positions and t not in recently_sold
-                      and t in ctx.prices and self.can_buy(t, ctx)]
+                      and t in ctx.prices and self.can_buy(t, ctx)
+                      # For dyre aktier (én aktie koster mere end budgettet) springes over, så pladsen går videre.
+                      and affordable(t, ctx.prices, ctx.fx, total * self.target_weight(t, ctx))]
         # De bedste kandidater globalt får pladserne; er deres børs lukket, venter pengene til den åbner.
         for t in candidates[:free]:
             if t in ctx.tradable:
-                orders.append(Order(t, "BUY", self.buy_reason(t, rank[t], ctx), budget_dkk=total * p["weight"]))
+                w = self.target_weight(t, ctx)
+                orders.append(Order(t, "BUY", self.buy_reason(t, rank[t], ctx) + self.size_note(t, w),
+                                    budget_dkk=total * w))
         return orders
+
+    # ---- positionsstørrelse ----
+    def target_weight(self, t, ctx) -> float:
+        """Andel af depotet til aktien. Med vol_sizing får rolige aktier mere og svingende aktier mindre,
+        så hver aktie bidrager nogenlunde lige meget til depotets udsving."""
+        p = self.params
+        if not p.get("vol_sizing"):
+            return p["weight"]
+        if getattr(self, "_vol_ctx", None) is not ctx:   # beregnes én gang pr. kørsel
+            self._vols = {s: v for s in ctx.closes.columns if (v := volatility(ctx.closes[s])) is not None}
+            self._median_vol = float(pd.Series(self._vols).median()) if self._vols else None
+            self._vol_ctx = ctx
+        vol = self._vols.get(t)
+        if not vol or not self._median_vol:
+            return p["weight"]
+        return min(p["max_target"], max(p["min_target"], p["weight"] * self._median_vol / vol))
+
+    def size_note(self, t, w) -> str:
+        if not self.params.get("vol_sizing") or t not in getattr(self, "_vols", {}):
+            return ""
+        kind = ("roligere end" if w > self.params["weight"] + 0.005 else
+                "mere svingende end" if w < self.params["weight"] - 0.005 else "som")
+        return (f" Størrelse: ca. {w:.0%} af depotet, da aktien er {kind} gennemsnittet "
+                f"(udsving {self._vols[t]:.0%} om året mod {self._median_vol:.0%}).")
