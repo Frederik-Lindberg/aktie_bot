@@ -110,5 +110,5 @@ class ExpertStrategy(RankedStrategy):
             parts.append("insidere har netto købt" if ins > 0 else "insidere har netto solgt")
         news = ctx.news.get(t)
         if news and news.get("summary"):
-            parts.append(f"nyheder (stemning {num(news['score'], 1)}): {news['summary']}")
+            parts.append(f"nyheder (stemning {num(news['score'], 1)}): {news['summary'].rstrip('.')}")
         return "; ".join(parts) + f". Nr. {rank} på ekspert-ranglisten."
