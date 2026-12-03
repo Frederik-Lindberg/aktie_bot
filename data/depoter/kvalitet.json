@@ -4,7 +4,7 @@
  "strategy": "QualityStrategy",
  "description": "Køber lønsomme selskaber med lav gæld og vækst til en fornuftig pris (nøgletal). Handler sjældent.",
  "created": "2026-12-02T20:42:05+00:00",
- "cash": 72461.82133009691,
+ "cash": 28.50939529126117,
  "start_value": 100000.0,
  "positions": {
   "XOM": {
@@ -27,6 +27,55 @@
    "cost_dkk": 8980.592267328273,
    "opened": "2026-12-02T20:42:05+00:00",
    "peak": 646.3099975585938
+  },
+  "TTE.PA": {
+   "ticker": "TTE.PA",
+   "shares": 22,
+   "cost_dkk": 13586.761211500656,
+   "opened": "2026-12-03T09:35:35+00:00",
+   "peak": 82.13999938964844
+  },
+  "EQNR.OL": {
+   "ticker": "EQNR.OL",
+   "shares": 34,
+   "cost_dkk": 9457.102738485984,
+   "opened": "2026-12-03T09:35:35+00:00",
+   "peak": 394.20001220703125
+  },
+  "SAN.PA": {
+   "ticker": "SAN.PA",
+   "shares": 12,
+   "cost_dkk": 9200.631203168923,
+   "opened": "2026-12-03T09:35:35+00:00",
+   "peak": 101.80000305175781
+  },
+  "DANSKE.CO": {
+   "ticker": "DANSKE.CO",
+   "shares": 37,
+   "cost_dkk": 13752.299774169922,
+   "opened": "2026-12-03T09:35:35+00:00",
+   "peak": 370.8999938964844
+  },
+  "DTE.DE": {
+   "ticker": "DTE.DE",
+   "shares": 51,
+   "cost_dkk": 10490.893993050462,
+   "opened": "2026-12-03T09:35:35+00:00",
+   "peak": 27.329999923706055
+  },
+  "ISP.MI": {
+   "ticker": "ISP.MI",
+   "shares": 243,
+   "cost_dkk": 10633.02322194923,
+   "opened": "2026-12-03T09:35:35+00:00",
+   "peak": 5.814000129699707
+  },
+  "ISS.CO": {
+   "ticker": "ISS.CO",
+   "shares": 17,
+   "cost_dkk": 5312.599792480469,
+   "opened": "2026-12-03T09:35:35+00:00",
+   "peak": 310.79998779296875
   }
  },
  "trades": [
@@ -65,6 +114,90 @@
    "amount_dkk": 8909.32,
    "fees_dkk": 71.27,
    "reason": "Kvalitet: egenkapitalforrentning 32 %, overskudsgrad 31 %, gæld/egenkapital 0,42, omsætningsvækst +26 %. Pris: forventet P/E 18,2, frit cash flow 1,0 % af markedsværdien. Nr. 13 på kvalitet/værdi-ranglisten (kvalitet 81%, værdi 40%)."
+  },
+  {
+   "time": "2026-12-03T09:35:35+00:00",
+   "ticker": "TTE.PA",
+   "name": "TotalEnergies",
+   "side": "KØB",
+   "shares": 22,
+   "price": 82.14,
+   "currency": "EUR",
+   "amount_dkk": 13504.0,
+   "fees_dkk": 82.76,
+   "reason": "Kvalitet: egenkapitalforrentning 18 %, overskudsgrad 10 %, gæld/egenkapital 0,46, omsætningsvækst +41 %. Pris: forventet P/E 7,8, frit cash flow 7,2 % af markedsværdien. Nr. 4 på kvalitet/værdi-ranglisten (kvalitet 65%, værdi 92%). Størrelse: ca. 14% af depotet, da aktien er roligere end gennemsnittet (udsving 21% om året mod 30%)."
+  },
+  {
+   "time": "2026-12-03T09:35:35+00:00",
+   "ticker": "EQNR.OL",
+   "name": "Equinor",
+   "side": "KØB",
+   "shares": 34,
+   "price": 394.2,
+   "currency": "NOK",
+   "amount_dkk": 9384.64,
+   "fees_dkk": 72.46,
+   "reason": "Kvalitet: egenkapitalforrentning 28 %, overskudsgrad 10 %, gæld/egenkapital 0,66, omsætningsvækst +27 %. Pris: forventet P/E 8,4, frit cash flow 34,2 % af markedsværdien. Nr. 5 på kvalitet/værdi-ranglisten (kvalitet 56%, værdi 98%). Størrelse: ca. 10% af depotet, da aktien er som gennemsnittet (udsving 31% om året mod 30%)."
+  },
+  {
+   "time": "2026-12-03T09:35:35+00:00",
+   "ticker": "SAN.PA",
+   "name": "Sanofi",
+   "side": "KØB",
+   "shares": 12,
+   "price": 101.8,
+   "currency": "EUR",
+   "amount_dkk": 9128.81,
+   "fees_dkk": 71.82,
+   "reason": "Kvalitet: egenkapitalforrentning 6 %, overskudsgrad 8 %, gæld/egenkapital 0,27, omsætningsvækst +16 %. Pris: forventet P/E 10,7, frit cash flow 6,8 % af markedsværdien. Nr. 12 på kvalitet/værdi-ranglisten (kvalitet 45%, værdi 86%). Størrelse: ca. 9% af depotet, da aktien er mere svingende end gennemsnittet (udsving 32% om året mod 30%)."
+  },
+  {
+   "time": "2026-12-03T09:35:35+00:00",
+   "ticker": "DANSKE.CO",
+   "name": "Danske Bank",
+   "side": "KØB",
+   "shares": 37,
+   "price": 370.9,
+   "currency": "DKK",
+   "amount_dkk": 13723.3,
+   "fees_dkk": 29.0,
+   "reason": "Kvalitet: egenkapitalforrentning 14 %, overskudsgrad 42 %, omsætningsvækst +9 %. Pris: forventet P/E 11,1. Nr. 14 på kvalitet/værdi-ranglisten (kvalitet 55%, værdi 68%). Størrelse: ca. 14% af depotet, da aktien er roligere end gennemsnittet (udsving 21% om året mod 30%)."
+  },
+  {
+   "time": "2026-12-03T09:35:35+00:00",
+   "ticker": "DTE.DE",
+   "name": "Deutsche Telekom",
+   "side": "KØB",
+   "shares": 51,
+   "price": 27.33,
+   "currency": "EUR",
+   "amount_dkk": 10415.85,
+   "fees_dkk": 75.04,
+   "reason": "Kvalitet: egenkapitalforrentning 15 %, overskudsgrad 7 %, gæld/egenkapital 1,60, omsætningsvækst +8 %. Pris: forventet P/E 10,7, frit cash flow 21,9 % af markedsværdien. Nr. 15 på kvalitet/værdi-ranglisten (kvalitet 33%, værdi 94%). Størrelse: ca. 11% af depotet, da aktien er roligere end gennemsnittet (udsving 28% om året mod 30%)."
+  },
+  {
+   "time": "2026-12-03T09:35:35+00:00",
+   "ticker": "ISP.MI",
+   "name": "Intesa Sanpaolo",
+   "side": "KØB",
+   "shares": 243,
+   "price": 5.814,
+   "currency": "EUR",
+   "amount_dkk": 10557.63,
+   "fees_dkk": 75.39,
+   "reason": "Kvalitet: egenkapitalforrentning 15 %, overskudsgrad 38 %, omsætningsvækst +6 %. Pris: forventet P/E 8,9. Nr. 16 på kvalitet/værdi-ranglisten (kvalitet 49%, værdi 73%). Størrelse: ca. 11% af depotet, da aktien er roligere end gennemsnittet (udsving 28% om året mod 30%)."
+  },
+  {
+   "time": "2026-12-03T09:35:35+00:00",
+   "ticker": "ISS.CO",
+   "name": "ISS",
+   "side": "KØB",
+   "shares": 17,
+   "price": 310.8,
+   "currency": "DKK",
+   "amount_dkk": 5283.6,
+   "fees_dkk": 29.0,
+   "reason": "Kvalitet: egenkapitalforrentning 29 %, overskudsgrad 3 %, gæld/egenkapital 2,01, omsætningsvækst +7 %. Pris: forventet P/E 13,5, frit cash flow 10,2 % af markedsværdien. Nr. 17 på kvalitet/værdi-ranglisten (kvalitet 39%, værdi 84%). Størrelse: ca. 11% af depotet, da aktien er roligere end gennemsnittet (udsving 26% om året mod 30%)."
   }
  ],
  "history": [
@@ -92,6 +225,11 @@
    "time": "2026-12-02T21:09:46+00:00",
    "value": 99756.6,
    "cash": 72461.82
+  },
+  {
+   "time": "2026-12-03T09:35:35+00:00",
+   "value": 99366.46,
+   "cash": 28.51
   }
  ]
 }

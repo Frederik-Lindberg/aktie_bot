@@ -4,10 +4,31 @@
  "strategy": "IndexStrategy",
  "description": "Køber verdensindekset (MSCI World) og holder det. Sammenligningsgrundlag for de andre depoter.",
  "created": "2026-12-02T20:30:20+00:00",
- "cash": 100000.0,
+ "cash": 54.74650558437861,
  "start_value": 100000.0,
- "positions": {},
- "trades": [],
+ "positions": {
+  "EUNL.DE": {
+   "ticker": "EUNL.DE",
+   "shares": 102,
+   "cost_dkk": 99945.25349441562,
+   "opened": "2026-12-03T09:35:35+00:00",
+   "peak": 130.60000610351562
+  }
+ },
+ "trades": [
+  {
+   "time": "2026-12-03T09:35:35+00:00",
+   "ticker": "EUNL.DE",
+   "name": "iShares MSCI World (verdensindeks)",
+   "side": "KØB",
+   "shares": 102,
+   "price": 130.6,
+   "currency": "EUR",
+   "amount_dkk": 99547.07,
+   "fees_dkk": 398.19,
+   "reason": "Investerer ledige kontanter i verdensindekset og holder det."
+  }
+ ],
  "history": [
   {
    "time": "2026-12-02T20:30:20+00:00",
@@ -48,6 +69,11 @@
    "time": "2026-12-02T21:09:46+00:00",
    "value": 100000.0,
    "cash": 100000.0
+  },
+  {
+   "time": "2026-12-03T09:35:35+00:00",
+   "value": 99601.81,
+   "cash": 54.75
   }
  ]
 }
