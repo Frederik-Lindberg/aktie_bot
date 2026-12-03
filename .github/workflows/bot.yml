@@ -3,10 +3,16 @@ name: Kør investeringsbot
 on:
   schedule:
     # Tider i UTC, mandag–fredag. Botten tjekker selv, hvilke børser der er åbne.
+    # GitHub springer nogle gange planlagte kørsler over, så hver tid har en reserve ca. 30 min senere.
+    # Er den første kørsel gået igennem, laver reserven ingenting (botten køber ikke det samme to gange).
     - cron: "45 8 * * 1-5"   # Europa efter åbning
-    - cron: "0 12 * * 1-5"   # Europa midt på dagen
+    - cron: "17 9 * * 1-5"   #   reserve
+    - cron: "7 12 * * 1-5"   # Europa midt på dagen
+    - cron: "37 12 * * 1-5"  #   reserve
     - cron: "5 15 * * 1-5"   # Europa + USA åbne samtidig
-    - cron: "45 19 * * 1-5"  # USA før lukning
+    - cron: "37 15 * * 1-5"  #   reserve
+    - cron: "15 19 * * 1-5"  # USA før lukning
+    - cron: "47 19 * * 1-5"  #   reserve
   workflow_dispatch: {}      # gør det muligt at starte den manuelt på GitHub
 
 permissions:
