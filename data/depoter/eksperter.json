@@ -4,7 +4,7 @@
  "strategy": "ExpertStrategy",
  "description": "Følger analytikernes anbefalinger og kursmål, insiderhandler og nyhederne (læst af Claude).",
  "created": "2026-12-02T20:42:05+00:00",
- "cash": 18024.29888033971,
+ "cash": 10388.03535791062,
  "start_value": 100000.0,
  "positions": {
   "AMD": {
@@ -69,6 +69,13 @@
    "cost_dkk": 6407.046235269406,
    "opened": "2026-12-03T09:35:35+00:00",
    "peak": 864.2999877929688
+  },
+  "UNH": {
+   "ticker": "UNH",
+   "shares": 3,
+   "cost_dkk": 7636.26352242909,
+   "opened": "2026-12-04T17:28:41+00:00",
+   "peak": 365.8500061035156
   }
  },
  "trades": [
@@ -179,6 +186,18 @@
    "amount_dkk": 6342.19,
    "fees_dkk": 64.86,
    "reason": "35 analytikere anbefaler i snit \"stærkt køb\" (1,4 på skala 1–5), kursmål +44 % over kursen; nyheder (stemning 0,0): Ingen væsentlige nyheder. Nr. 12 på ekspert-ranglisten. Størrelse: ca. 7% af depotet, da aktien er mere svingende end gennemsnittet (udsving 44% om året mod 30%)."
+  },
+  {
+   "time": "2026-12-04T17:28:41+00:00",
+   "ticker": "UNH",
+   "name": "UnitedHealth",
+   "side": "KØB",
+   "shares": 3,
+   "price": 365.85,
+   "currency": "USD",
+   "amount_dkk": 7568.34,
+   "fees_dkk": 67.92,
+   "reason": "26 analytikere anbefaler i snit \"køb\" (1,6 på skala 1–5), kursmål +29 % over kursen; nyheder (stemning 0,2): Raymond James opgraderer til Strong Buy; selskabet lover bedre lægerelationer i 2027. Nr. 8 på ekspert-ranglisten. Størrelse: ca. 8% af depotet, da aktien er mere svingende end gennemsnittet (udsving 35% om året mod 29%)."
   }
  ],
  "history": [
@@ -246,6 +265,11 @@
    "time": "2026-12-04T10:00:33+00:00",
    "value": 99120.06,
    "cash": 18024.3
+  },
+  {
+   "time": "2026-12-04T17:28:41+00:00",
+   "value": 96931.25,
+   "cash": 10388.04
   }
  ]
 }
