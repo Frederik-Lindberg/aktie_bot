@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-04T09:56:19+00:00",
+ "generated": "2026-12-04T10:00:33+00:00",
  "benchmark": "indeks",
- "tradable": 54,
+ "tradable": 55,
  "depots": [
   {
    "id": "trend",
    "name": "Trend",
    "description": "Køber aktier i stærk og stabil optrend (momentum) og sælger, når trenden knækker.",
    "created": "2026-12-02T20:30:20+00:00",
-   "value": 99782.15,
+   "value": 99765.41,
    "cash": 9089.43,
    "start_value": 100000.0,
-   "return_pct": -0.22,
+   "return_pct": -0.23,
    "fees_total": 586.07,
    "n_trades": 10,
    "history": [
@@ -74,6 +74,10 @@
     {
      "t": "2026-12-04T09:56:19+00:00",
      "v": 99782.15
+    },
+    {
+     "t": "2026-12-04T10:00:33+00:00",
+     "v": 99765.41
     }
    ],
    "positions": [
@@ -81,12 +85,12 @@
      "ticker": "AMBU-B.CO",
      "name": "Ambu",
      "shares": 103,
-     "price": 97.65,
+     "price": 97.6,
      "currency": "DKK",
-     "value_dkk": 10057.95,
+     "value_dkk": 10052.8,
      "cost_dkk": 9880.95,
-     "pnl_dkk": 177.0,
-     "pnl_pct": 1.79,
+     "pnl_dkk": 171.85,
+     "pnl_pct": 1.74,
      "weight_pct": 10.08,
      "opened": "2026-12-03T09:35:35+00:00"
     },
@@ -94,12 +98,12 @@
      "ticker": "IBE.MC",
      "name": "Iberdrola",
      "shares": 56,
-     "price": 23.97,
+     "price": 23.96,
      "currency": "EUR",
-     "value_dkk": 10031.43,
+     "value_dkk": 10026.97,
      "cost_dkk": 9945.59,
-     "pnl_dkk": 85.84,
-     "pnl_pct": 0.86,
+     "pnl_dkk": 81.39,
+     "pnl_pct": 0.82,
      "weight_pct": 10.05,
      "opened": "2026-12-03T09:35:35+00:00"
     },
@@ -109,10 +113,10 @@
      "shares": 5,
      "price": 285.6,
      "currency": "USD",
-     "value_dkk": 9875.68,
+     "value_dkk": 9876.59,
      "cost_dkk": 9941.34,
-     "pnl_dkk": -65.66,
-     "pnl_pct": -0.66,
+     "pnl_dkk": -64.75,
+     "pnl_pct": -0.65,
      "weight_pct": 9.9,
      "opened": "2026-12-02T20:32:20+00:00"
     },
@@ -126,7 +130,7 @@
      "cost_dkk": 9863.6,
      "pnl_dkk": -51.2,
      "pnl_pct": -0.52,
-     "weight_pct": 9.83,
+     "weight_pct": 9.84,
      "opened": "2026-12-03T09:35:35+00:00"
     },
     {
@@ -135,10 +139,10 @@
      "shares": 8,
      "price": 175.15,
      "currency": "USD",
-     "value_dkk": 9690.33,
+     "value_dkk": 9691.23,
      "cost_dkk": 9674.42,
-     "pnl_dkk": 15.91,
-     "pnl_pct": 0.16,
+     "pnl_dkk": 16.81,
+     "pnl_pct": 0.17,
      "weight_pct": 9.71,
      "opened": "2026-12-02T20:30:20+00:00"
     },
@@ -148,11 +152,11 @@
      "shares": 2,
      "price": 666.83,
      "currency": "USD",
-     "value_dkk": 9223.25,
+     "value_dkk": 9224.1,
      "cost_dkk": 9388.0,
-     "pnl_dkk": -164.76,
+     "pnl_dkk": -163.9,
      "pnl_pct": -1.75,
-     "weight_pct": 9.24,
+     "weight_pct": 9.25,
      "opened": "2026-12-02T20:30:20+00:00"
     },
     {
@@ -161,10 +165,10 @@
      "shares": 3,
      "price": 430.33,
      "currency": "USD",
-     "value_dkk": 8928.15,
+     "value_dkk": 8928.98,
      "cost_dkk": 9038.0,
-     "pnl_dkk": -109.85,
-     "pnl_pct": -1.22,
+     "pnl_dkk": -109.02,
+     "pnl_pct": -1.21,
      "weight_pct": 8.95,
      "opened": "2026-12-02T20:30:20+00:00"
     },
@@ -172,12 +176,12 @@
      "ticker": "GMAB.CO",
      "name": "Genmab",
      "shares": 2,
-     "price": 4133.0,
+     "price": 4128.0,
      "currency": "DKK",
-     "value_dkk": 8266.0,
+     "value_dkk": 8256.0,
      "cost_dkk": 8237.0,
-     "pnl_dkk": 29.0,
-     "pnl_pct": 0.35,
+     "pnl_dkk": 19.0,
+     "pnl_pct": 0.23,
      "weight_pct": 8.28,
      "opened": "2026-12-03T09:35:35+00:00"
     },
@@ -187,11 +191,11 @@
      "shares": 2,
      "price": 574.46,
      "currency": "USD",
-     "value_dkk": 7945.63,
+     "value_dkk": 7946.37,
      "cost_dkk": 8037.75,
-     "pnl_dkk": -92.11,
-     "pnl_pct": -1.15,
-     "weight_pct": 7.96,
+     "pnl_dkk": -91.38,
+     "pnl_pct": -1.14,
+     "weight_pct": 7.97,
      "opened": "2026-12-02T20:30:20+00:00"
     },
     {
@@ -200,10 +204,10 @@
      "shares": 2,
      "price": 423.6,
      "currency": "CHF",
-     "value_dkk": 6861.9,
+     "value_dkk": 6860.54,
      "cost_dkk": 6903.93,
-     "pnl_dkk": -42.03,
-     "pnl_pct": -0.61,
+     "pnl_dkk": -43.38,
+     "pnl_pct": -0.63,
      "weight_pct": 6.88,
      "opened": "2026-12-03T09:35:35+00:00"
     }
@@ -336,10 +340,10 @@
    "name": "Kvalitet/værdi",
    "description": "Køber lønsomme selskaber med lav gæld og vækst til en fornuftig pris (nøgletal). Handler sjældent.",
    "created": "2026-12-02T20:42:05+00:00",
-   "value": 98652.62,
+   "value": 98640.54,
    "cash": 28.51,
    "start_value": 100000.0,
-   "return_pct": -1.35,
+   "return_pct": -1.36,
    "fees_total": 650.77,
    "n_trades": 10,
    "history": [
@@ -390,6 +394,10 @@
     {
      "t": "2026-12-04T09:56:19+00:00",
      "v": 98652.62
+    },
+    {
+     "t": "2026-12-04T10:00:33+00:00",
+     "v": 98640.54
     }
    ],
    "positions": [
@@ -397,12 +405,12 @@
      "ticker": "DANSKE.CO",
      "name": "Danske Bank",
      "shares": 37,
-     "price": 368.5,
+     "price": 368.4,
      "currency": "DKK",
-     "value_dkk": 13634.5,
+     "value_dkk": 13630.8,
      "cost_dkk": 13752.3,
-     "pnl_dkk": -117.8,
-     "pnl_pct": -0.86,
+     "pnl_dkk": -121.5,
+     "pnl_pct": -0.88,
      "weight_pct": 13.82,
      "opened": "2026-12-03T09:35:35+00:00"
     },
@@ -412,10 +420,10 @@
      "shares": 22,
      "price": 81.28,
      "currency": "EUR",
-     "value_dkk": 13363.28,
+     "value_dkk": 13362.92,
      "cost_dkk": 13586.76,
-     "pnl_dkk": -223.48,
-     "pnl_pct": -1.64,
+     "pnl_dkk": -223.84,
+     "pnl_pct": -1.65,
      "weight_pct": 13.55,
      "opened": "2026-12-03T09:35:35+00:00"
     },
@@ -423,12 +431,12 @@
      "ticker": "DTE.DE",
      "name": "Deutsche Telekom",
      "shares": 51,
-     "price": 27.52,
+     "price": 27.51,
      "currency": "EUR",
-     "value_dkk": 10488.79,
+     "value_dkk": 10484.69,
      "cost_dkk": 10490.89,
-     "pnl_dkk": -2.11,
-     "pnl_pct": -0.02,
+     "pnl_dkk": -6.2,
+     "pnl_pct": -0.06,
      "weight_pct": 10.63,
      "opened": "2026-12-03T09:35:35+00:00"
     },
@@ -438,10 +446,10 @@
      "shares": 243,
      "price": 5.7,
      "currency": "EUR",
-     "value_dkk": 10360.21,
+     "value_dkk": 10352.67,
      "cost_dkk": 10633.02,
-     "pnl_dkk": -272.81,
-     "pnl_pct": -2.57,
+     "pnl_dkk": -280.35,
+     "pnl_pct": -2.64,
      "weight_pct": 10.5,
      "opened": "2026-12-03T09:35:35+00:00"
     },
@@ -451,10 +459,10 @@
      "shares": 4,
      "price": 344.08,
      "currency": "USD",
-     "value_dkk": 9518.27,
+     "value_dkk": 9519.15,
      "cost_dkk": 9514.59,
-     "pnl_dkk": 3.68,
-     "pnl_pct": 0.04,
+     "pnl_dkk": 4.56,
+     "pnl_pct": 0.05,
      "weight_pct": 9.65,
      "opened": "2026-12-02T20:42:05+00:00"
     },
@@ -462,12 +470,12 @@
      "ticker": "EQNR.OL",
      "name": "Equinor",
      "shares": 34,
-     "price": 392.5,
+     "price": 392.3,
      "currency": "NOK",
-     "value_dkk": 9277.44,
+     "value_dkk": 9275.38,
      "cost_dkk": 9457.1,
-     "pnl_dkk": -179.66,
-     "pnl_pct": -1.9,
+     "pnl_dkk": -181.72,
+     "pnl_pct": -1.92,
      "weight_pct": 9.4,
      "opened": "2026-12-03T09:35:35+00:00"
     },
@@ -477,9 +485,9 @@
      "shares": 12,
      "price": 100.46,
      "currency": "EUR",
-     "value_dkk": 9009.09,
+     "value_dkk": 9008.85,
      "cost_dkk": 9200.63,
-     "pnl_dkk": -191.54,
+     "pnl_dkk": -191.78,
      "pnl_pct": -2.08,
      "weight_pct": 9.13,
      "opened": "2026-12-03T09:35:35+00:00"
@@ -490,10 +498,10 @@
      "shares": 8,
      "price": 161.37,
      "currency": "USD",
-     "value_dkk": 8927.94,
+     "value_dkk": 8928.77,
      "cost_dkk": 9043.0,
-     "pnl_dkk": -115.05,
-     "pnl_pct": -1.27,
+     "pnl_dkk": -114.23,
+     "pnl_pct": -1.26,
      "weight_pct": 9.05,
      "opened": "2026-12-02T20:42:05+00:00"
     },
@@ -503,10 +511,10 @@
      "shares": 2,
      "price": 627.51,
      "currency": "USD",
-     "value_dkk": 8679.39,
+     "value_dkk": 8680.2,
      "cost_dkk": 8980.59,
-     "pnl_dkk": -301.2,
-     "pnl_pct": -3.35,
+     "pnl_dkk": -300.4,
+     "pnl_pct": -3.34,
      "weight_pct": 8.8,
      "opened": "2026-12-02T20:42:05+00:00"
     },
@@ -514,12 +522,12 @@
      "ticker": "ISS.CO",
      "name": "ISS",
      "shares": 17,
-     "price": 315.6,
+     "price": 315.8,
      "currency": "DKK",
-     "value_dkk": 5365.2,
+     "value_dkk": 5368.6,
      "cost_dkk": 5312.6,
-     "pnl_dkk": 52.6,
-     "pnl_pct": 0.99,
+     "pnl_dkk": 56.0,
+     "pnl_pct": 1.05,
      "weight_pct": 5.44,
      "opened": "2026-12-03T09:35:35+00:00"
     }
@@ -652,10 +660,10 @@
    "name": "Eksperter",
    "description": "Følger analytikernes anbefalinger og kursmål, insiderhandler og nyhederne (læst af Claude).",
    "created": "2026-12-02T20:42:05+00:00",
-   "value": 99320.08,
+   "value": 99120.06,
    "cash": 18024.3,
    "start_value": 100000.0,
-   "return_pct": -0.68,
+   "return_pct": -0.88,
    "fees_total": 644.32,
    "n_trades": 9,
    "history": [
@@ -706,6 +714,10 @@
     {
      "t": "2026-12-04T09:56:19+00:00",
      "v": 99320.08
+    },
+    {
+     "t": "2026-12-04T10:00:33+00:00",
+     "v": 99120.06
     }
    ],
    "positions": [
@@ -715,11 +727,11 @@
      "shares": 242,
      "price": 5.7,
      "currency": "EUR",
-     "value_dkk": 10317.57,
+     "value_dkk": 10310.07,
      "cost_dkk": 10589.47,
-     "pnl_dkk": -271.89,
-     "pnl_pct": -2.57,
-     "weight_pct": 10.39,
+     "pnl_dkk": -279.4,
+     "pnl_pct": -2.64,
+     "weight_pct": 10.4,
      "opened": "2026-12-03T09:35:35+00:00"
     },
     {
@@ -728,11 +740,11 @@
      "shares": 3,
      "price": 490.43,
      "currency": "USD",
-     "value_dkk": 10175.06,
+     "value_dkk": 10176.0,
      "cost_dkk": 9662.72,
-     "pnl_dkk": 512.34,
-     "pnl_pct": 5.3,
-     "weight_pct": 10.24,
+     "pnl_dkk": 513.28,
+     "pnl_pct": 5.31,
+     "weight_pct": 10.27,
      "opened": "2026-12-02T20:42:05+00:00"
     },
     {
@@ -741,11 +753,11 @@
      "shares": 3,
      "price": 467.11,
      "currency": "USD",
-     "value_dkk": 9691.23,
+     "value_dkk": 9692.13,
      "cost_dkk": 9942.92,
-     "pnl_dkk": -251.69,
-     "pnl_pct": -2.53,
-     "weight_pct": 9.76,
+     "pnl_dkk": -250.79,
+     "pnl_pct": -2.52,
+     "weight_pct": 9.78,
      "opened": "2026-12-02T20:42:05+00:00"
     },
     {
@@ -754,11 +766,11 @@
      "shares": 4,
      "price": 344.08,
      "currency": "USD",
-     "value_dkk": 9518.27,
+     "value_dkk": 9519.15,
      "cost_dkk": 9496.99,
-     "pnl_dkk": 21.28,
-     "pnl_pct": 0.22,
-     "weight_pct": 9.58,
+     "pnl_dkk": 22.16,
+     "pnl_pct": 0.23,
+     "weight_pct": 9.6,
      "opened": "2026-12-02T20:55:01+00:00"
     },
     {
@@ -767,11 +779,11 @@
      "shares": 21,
      "price": 65.34,
      "currency": "USD",
-     "value_dkk": 9489.36,
+     "value_dkk": 9490.24,
      "cost_dkk": 9674.54,
-     "pnl_dkk": -185.18,
-     "pnl_pct": -1.91,
-     "weight_pct": 9.55,
+     "pnl_dkk": -184.3,
+     "pnl_pct": -1.9,
+     "weight_pct": 9.57,
      "opened": "2026-12-02T20:42:05+00:00"
     },
     {
@@ -780,11 +792,11 @@
      "shares": 5,
      "price": 258.78,
      "currency": "USD",
-     "value_dkk": 8948.28,
+     "value_dkk": 8949.1,
      "cost_dkk": 9108.34,
-     "pnl_dkk": -160.07,
-     "pnl_pct": -1.76,
-     "weight_pct": 9.01,
+     "pnl_dkk": -159.24,
+     "pnl_pct": -1.75,
+     "weight_pct": 9.03,
      "opened": "2026-12-02T20:55:01+00:00"
     },
     {
@@ -793,11 +805,11 @@
      "shares": 2,
      "price": 627.51,
      "currency": "USD",
-     "value_dkk": 8679.39,
+     "value_dkk": 8680.2,
      "cost_dkk": 8980.59,
-     "pnl_dkk": -301.2,
-     "pnl_pct": -3.35,
-     "weight_pct": 8.74,
+     "pnl_dkk": -300.4,
+     "pnl_pct": -3.34,
+     "weight_pct": 8.76,
      "opened": "2026-12-02T20:42:05+00:00"
     },
     {
@@ -806,24 +818,24 @@
      "shares": 4,
      "price": 291.71,
      "currency": "USD",
-     "value_dkk": 8069.56,
+     "value_dkk": 8070.31,
      "cost_dkk": 8113.08,
-     "pnl_dkk": -43.52,
-     "pnl_pct": -0.54,
-     "weight_pct": 8.12,
+     "pnl_dkk": -42.77,
+     "pnl_pct": -0.53,
+     "weight_pct": 8.14,
      "opened": "2026-12-02T20:42:05+00:00"
     },
     {
      "ticker": "ADYEN.AS",
      "name": "Adyen",
      "shares": 1,
-     "price": 0.0,
+     "price": 830.8,
      "currency": "EUR",
-     "value_dkk": 6407.05,
+     "value_dkk": 6208.57,
      "cost_dkk": 6407.05,
-     "pnl_dkk": 0.0,
-     "pnl_pct": 0.0,
-     "weight_pct": 6.45,
+     "pnl_dkk": -198.48,
+     "pnl_pct": -3.1,
+     "weight_pct": 6.26,
      "opened": "2026-12-03T09:35:35+00:00"
     }
    ],
@@ -943,10 +955,10 @@
    "name": "Indeks",
    "description": "Køber verdensindekset (MSCI World) og holder det. Sammenligningsgrundlag for de andre depoter.",
    "created": "2026-12-02T20:30:20+00:00",
-   "value": 99233.23,
+   "value": 99203.89,
    "cash": 54.75,
    "start_value": 100000.0,
-   "return_pct": -0.77,
+   "return_pct": -0.8,
    "fees_total": 398.19,
    "n_trades": 1,
    "history": [
@@ -1009,6 +1021,10 @@
     {
      "t": "2026-12-04T09:56:19+00:00",
      "v": 99233.23
+    },
+    {
+     "t": "2026-12-04T10:00:33+00:00",
+     "v": 99203.89
     }
    ],
    "positions": [
@@ -1016,12 +1032,12 @@
      "ticker": "EUNL.DE",
      "name": "iShares MSCI World (verdensindeks)",
      "shares": 102,
-     "price": 130.11,
+     "price": 130.07,
      "currency": "EUR",
-     "value_dkk": 99178.48,
+     "value_dkk": 99149.15,
      "cost_dkk": 99945.25,
-     "pnl_dkk": -766.77,
-     "pnl_pct": -0.77,
+     "pnl_dkk": -796.11,
+     "pnl_pct": -0.8,
      "weight_pct": 99.94,
      "opened": "2026-12-03T09:35:35+00:00"
     }
