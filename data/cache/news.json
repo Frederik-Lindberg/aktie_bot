@@ -2,104 +2,104 @@
 "data": {
 "ADYEN.AS": {
 "score": 0.0,
-"summary": "Ingen væsentlige nyheder"
+"summary": "Ingen væsentlige nyheder."
 },
 "AMD": {
-"score": -0.2,
-"summary": "Chipaktier faldt efter rapport om, at OpenAI halter efter salgsmål; dog rotation fra Nvidia til rivaler."
+"score": -0.3,
+"summary": "AI-aktier falder bredt efter rapport om, at OpenAIs omsætning ligger 20% under målet."
 },
 "AMZN": {
-"score": 0.15,
-"summary": "Amazon lancerer stor open-weight AI-model Ergo på egne Trainium3-chips; fokus på AWS-vækst."
+"score": -0.1,
+"summary": "Generel AI-uro efter OpenAI-rapport, men ses som defensiv kvalitetsaktie."
 },
 "ASML.AS": {
-"score": 0.0,
-"summary": "Positive udstyrsprognoser fra Goldman og JPM modvejes af risiko for nye Kina-eksportrestriktioner."
+"score": -0.2,
+"summary": "Udsolgt til 2027, men leveringsforsinkelse til Terafab, eksportstrid og AI-udsalg presser."
 },
 "AVGO": {
-"score": -0.05,
-"summary": "Faldt på OpenAI-rapport, men forventninger til custom AI-chips før regnskab 9. december er positive."
+"score": -0.35,
+"summary": "Falder ca. 8% før regnskab 9. dec. på tvivl om OpenAIs store custom-chip-program."
 },
 "BAVA.CO": {
 "score": 0.05,
-"summary": "Ny finansdirektør udnævnt; analyse antyder undervurdering."
+"summary": "Ny finansdirektør udnævnt; ellers ingen væsentlige nyheder."
 },
 "CAT": {
-"score": 0.15,
-"summary": "JPMorgan fastholder Overweight; ny lov om datacenter-permitting gavner infrastrukturefterspørgsel."
+"score": 0.1,
+"summary": "Stigende efterspørgsel på strømløsninger til AI-datacentre og ny lov om datacenter-tilladelser."
 },
 "CRM": {
-"score": -0.55,
-"summary": "Aktien faldt kraftigt efter Q3 trods beat, pga. svag Q4-prognose og langsommere vækst."
+"score": -0.3,
+"summary": "Aktien faldt efter nedjusteret cRPO-vækst til ca. 10% fra 15%."
 },
 "DSV.CO": {
 "score": 0.0,
-"summary": "Ingen væsentlige nyheder"
+"summary": "Ingen væsentlige nyheder."
 },
 "DTE.DE": {
 "score": 0.0,
-"summary": "Ingen nyheder fundet"
+"summary": "Ingen væsentlige nyheder."
 },
 "FLS.CO": {
 "score": 0.0,
 "summary": "Ingen nyheder fundet"
 },
 "GOOGL": {
-"score": 0.05,
-"summary": "Google planlægger personlig AI-agent i Search fra 2027; ellers mest generelle nyheder."
+"score": 0.0,
+"summary": "Ingen væsentlige nyheder; arbejder mod reklamer i Gemini."
 },
 "ISP.MI": {
-"score": 0.4,
-"summary": "Antitrustgodkendelse af Monte dei Paschi-overtagelse, dog med strenge betingelser og frasalg af filialer."
+"score": 0.5,
+"summary": "Italiensk konkurrencemyndighed godkender overtagelse af Monte dei Paschi med strenge betingelser."
 },
 "META": {
-"score": -0.05,
-"summary": "Meta overvejer smartphone og andre AI-enheder; ingen afgørende nyheder."
+"score": -0.1,
+"summary": "Overvejer telefonlignende enhed; generel AI-uro om kapitaludgifter rammer sektoren."
 },
 "MSFT": {
-"score": -0.1,
-"summary": "Svag AI-stemning og OpenAI-salgsbekymringer; Burry nævner Microsoft som foretrukket cloud-aktie."
+"score": -0.25,
+"summary": "Stor eksponering mod OpenAI, hvis omsætning angiveligt halter 20% efter målet."
 },
 "NOW": {
-"score": -0.15,
-"summary": "Faldt med softwaresektoren efter Salesforces svage prognose; udvidet AI-samarbejde med AWS."
+"score": 0.1,
+"summary": "Udvidet AI-partnerskab med AWS; aktien handles historisk billigt."
 },
 "NVDA": {
-"score": -0.6,
-"summary": "Huang indrømmede chipsmugling til Kina under hård Senathøring; risiko for strammere regulering."
+"score": -0.7,
+"summary": "Forsinket kvartalsrapport, svigt i interne kontroller og CEO-skandale i Kongressen sender aktien ned ca. 8%."
 },
 "ORCL": {
-"score": -0.3,
-"summary": "Faldt efter OpenAI-salgsrapport; Michael Burry kalder Oracle en potentiel 'WorldCom'."
+"score": -0.55,
+"summary": "Under $100 og rekordhøje kreditspænd efter OpenAI-omsætningsmiss; stor afhængighed af OpenAI-backlog."
 },
 "PLTR": {
-"score": 0.0,
-"summary": "ARK sælger aktier; ellers ingen væsentlige selskabsspecifikke nyheder."
+"score": 0.05,
+"summary": "Bernstein starter med Outperform; CTO sælger aktier for $20 mio. via plan."
 },
 "RHM.DE": {
-"score": -0.5,
-"summary": "Rheinmetall sænker 2030-omsætningsmål markant efter aflyst fregatordre; delvist opvejet af rumænsk ordre."
+"score": 0.0,
+"summary": "Ingen væsentlige nyheder."
 },
 "SAP.DE": {
-"score": 0.0,
-"summary": "SAP overvejer angiveligt 10.000 jobnedskæringer; ellers økosystemnyheder."
+"score": 0.05,
+"summary": "Overvejer angiveligt 10.000 jobnedskæringer, som kan styrke marginer."
 },
 "SU.PA": {
-"score": 0.1,
-"summary": "Nyt energieffektiviseringssamarbejde med Nestlé og samarbejde med Veolia om væskekølede datacentre."
+"score": 0.15,
+"summary": "Nyt globalt energieffektivitetssamarbejde med Nestlé og datacenter-samarbejde med Veolia."
 },
 "UBER": {
-"score": 0.15,
-"summary": "Uber og Motional lancerer førerløse ture i Las Vegas; Amazon-leveringsaftale styrker positionen."
+"score": -0.15,
+"summary": "Aktien presset af robotaxifrygt og DoorDash-opkøb af Instacart, der styrker konkurrencen."
 },
 "UNH": {
-"score": 0.25,
-"summary": "Raymond James opgraderer til Strong Buy; selskabet lover bedre lægerelationer i 2027."
+"score": 0.3,
+"summary": "Raymond James opgraderer til Strong Buy og forventer indtjeningsgenopretning."
 },
 "V": {
-"score": 0.05,
-"summary": "Udbytteforhøjelse og AI-baseret svindelbeskyttelse; ingen større nyheder."
+"score": 0.1,
+"summary": "Gennemfører opkøb af BioCatch for $2,4 mia. til styrkelse af svindelforebyggelse."
 }
 },
-"date": "2026-12-04"
+"date": "2026-12-05"
 }
