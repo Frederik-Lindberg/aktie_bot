@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T05:39:43+00:00",
+ "generated": "2026-12-10T05:56:38+00:00",
  "benchmark": "indeks",
  "tradable": 0,
  "depots": [
@@ -8,7 +8,7 @@
    "name": "Trend",
    "description": "Køber aktier i stærk og stabil optrend (momentum) og sælger, når trenden knækker.",
    "created": "2026-12-02T20:30:20+00:00",
-   "value": 98686.05,
+   "value": 98687.86,
    "cash": 9089.43,
    "start_value": 100000.0,
    "return_pct": -1.31,
@@ -194,6 +194,10 @@
     {
      "t": "2026-12-10T05:39:43+00:00",
      "v": 98686.05
+    },
+    {
+     "t": "2026-12-10T05:56:38+00:00",
+     "v": 98687.86
     }
    ],
    "positions": [
@@ -203,10 +207,10 @@
      "shares": 5,
      "price": 291.54,
      "currency": "USD",
-     "value_dkk": 10012.17,
+     "value_dkk": 10012.99,
      "cost_dkk": 9941.34,
-     "pnl_dkk": 70.83,
-     "pnl_pct": 0.71,
+     "pnl_dkk": 71.65,
+     "pnl_pct": 0.72,
      "weight_pct": 10.15,
      "opened": "2026-12-02T20:32:20+00:00"
     },
@@ -242,10 +246,10 @@
      "shares": 8,
      "price": 176.53,
      "currency": "USD",
-     "value_dkk": 9699.93,
+     "value_dkk": 9700.72,
      "cost_dkk": 9674.42,
-     "pnl_dkk": 25.51,
-     "pnl_pct": 0.26,
+     "pnl_dkk": 26.3,
+     "pnl_pct": 0.27,
      "weight_pct": 9.83,
      "opened": "2026-12-02T20:30:20+00:00"
     },
@@ -268,10 +272,10 @@
      "shares": 2,
      "price": 676.7,
      "currency": "USD",
-     "value_dkk": 9295.79,
+     "value_dkk": 9296.55,
      "cost_dkk": 9388.0,
-     "pnl_dkk": -92.21,
-     "pnl_pct": -0.98,
+     "pnl_dkk": -91.46,
+     "pnl_pct": -0.97,
      "weight_pct": 9.42,
      "opened": "2026-12-02T20:30:20+00:00"
     },
@@ -281,10 +285,10 @@
      "shares": 3,
      "price": 439.72,
      "currency": "USD",
-     "value_dkk": 9060.61,
+     "value_dkk": 9061.35,
      "cost_dkk": 9038.0,
-     "pnl_dkk": 22.61,
-     "pnl_pct": 0.25,
+     "pnl_dkk": 23.35,
+     "pnl_pct": 0.26,
      "weight_pct": 9.18,
      "opened": "2026-12-02T20:30:20+00:00"
     },
@@ -294,10 +298,10 @@
      "shares": 2,
      "price": 571.49,
      "currency": "USD",
-     "value_dkk": 7850.52,
+     "value_dkk": 7851.16,
      "cost_dkk": 8037.75,
-     "pnl_dkk": -187.22,
-     "pnl_pct": -2.33,
+     "pnl_dkk": -186.58,
+     "pnl_pct": -2.32,
      "weight_pct": 7.96,
      "opened": "2026-12-02T20:30:20+00:00"
     },
@@ -320,10 +324,10 @@
      "shares": 2,
      "price": 420.8,
      "currency": "CHF",
-     "value_dkk": 6784.56,
+     "value_dkk": 6782.62,
      "cost_dkk": 6903.93,
-     "pnl_dkk": -119.37,
-     "pnl_pct": -1.73,
+     "pnl_dkk": -121.3,
+     "pnl_pct": -1.76,
      "weight_pct": 6.87,
      "opened": "2026-12-03T09:35:35+00:00"
     }
@@ -456,7 +460,7 @@
    "name": "Kvalitet/værdi",
    "description": "Køber lønsomme selskaber med lav gæld og vækst til en fornuftig pris (nøgletal). Handler sjældent.",
    "created": "2026-12-02T20:42:05+00:00",
-   "value": 97648.12,
+   "value": 97651.62,
    "cash": 28.51,
    "start_value": 100000.0,
    "return_pct": -2.35,
@@ -630,6 +634,10 @@
     {
      "t": "2026-12-10T05:39:43+00:00",
      "v": 97648.12
+    },
+    {
+     "t": "2026-12-10T05:56:38+00:00",
+     "v": 97651.62
     }
    ],
    "positions": [
@@ -691,10 +699,10 @@
      "shares": 34,
      "price": 390.0,
      "currency": "NOK",
-     "value_dkk": 9250.18,
+     "value_dkk": 9251.5,
      "cost_dkk": 9457.1,
-     "pnl_dkk": -206.93,
-     "pnl_pct": -2.19,
+     "pnl_dkk": -205.6,
+     "pnl_pct": -2.17,
      "weight_pct": 9.47,
      "opened": "2026-12-03T09:35:35+00:00"
     },
@@ -704,10 +712,10 @@
      "shares": 8,
      "price": 163.31,
      "currency": "USD",
-     "value_dkk": 8973.52,
+     "value_dkk": 8974.25,
      "cost_dkk": 9043.0,
-     "pnl_dkk": -69.48,
-     "pnl_pct": -0.77,
+     "pnl_dkk": -68.75,
+     "pnl_pct": -0.76,
      "weight_pct": 9.19,
      "opened": "2026-12-02T20:42:05+00:00"
     },
@@ -717,10 +725,10 @@
      "shares": 2,
      "price": 651.17,
      "currency": "USD",
-     "value_dkk": 8945.08,
+     "value_dkk": 8945.81,
      "cost_dkk": 8980.59,
-     "pnl_dkk": -35.51,
-     "pnl_pct": -0.4,
+     "pnl_dkk": -34.78,
+     "pnl_pct": -0.39,
      "weight_pct": 9.16,
      "opened": "2026-12-02T20:42:05+00:00"
     },
@@ -743,10 +751,10 @@
      "shares": 4,
      "price": 316.37,
      "currency": "USD",
-     "value_dkk": 8691.91,
+     "value_dkk": 8692.62,
      "cost_dkk": 9514.59,
-     "pnl_dkk": -822.68,
-     "pnl_pct": -8.65,
+     "pnl_dkk": -821.97,
+     "pnl_pct": -8.64,
      "weight_pct": 8.9,
      "opened": "2026-12-02T20:42:05+00:00"
     },
@@ -892,10 +900,10 @@
    "name": "Eksperter",
    "description": "Følger analytikernes anbefalinger og kursmål, insiderhandler og nyhederne (læst af Claude).",
    "created": "2026-12-02T20:42:05+00:00",
-   "value": 96044.83,
+   "value": 96050.45,
    "cash": 10388.04,
    "start_value": 100000.0,
-   "return_pct": -3.96,
+   "return_pct": -3.95,
    "fees_total": 712.24,
    "n_trades": 10,
    "history": [
@@ -1066,6 +1074,10 @@
     {
      "t": "2026-12-10T05:39:43+00:00",
      "v": 96044.83
+    },
+    {
+     "t": "2026-12-10T05:56:38+00:00",
+     "v": 96050.45
     }
    ],
    "positions": [
@@ -1088,10 +1100,10 @@
      "shares": 3,
      "price": 457.89,
      "currency": "USD",
-     "value_dkk": 9435.01,
+     "value_dkk": 9435.78,
      "cost_dkk": 9942.92,
-     "pnl_dkk": -507.91,
-     "pnl_pct": -5.11,
+     "pnl_dkk": -507.14,
+     "pnl_pct": -5.1,
      "weight_pct": 9.82,
      "opened": "2026-12-02T20:42:05+00:00"
     },
@@ -1101,10 +1113,10 @@
      "shares": 3,
      "price": 437.85,
      "currency": "USD",
-     "value_dkk": 9022.08,
+     "value_dkk": 9022.81,
      "cost_dkk": 9662.72,
-     "pnl_dkk": -640.64,
-     "pnl_pct": -6.63,
+     "pnl_dkk": -639.91,
+     "pnl_pct": -6.62,
      "weight_pct": 9.39,
      "opened": "2026-12-02T20:42:05+00:00"
     },
@@ -1114,10 +1126,10 @@
      "shares": 2,
      "price": 651.17,
      "currency": "USD",
-     "value_dkk": 8945.08,
+     "value_dkk": 8945.81,
      "cost_dkk": 8980.59,
-     "pnl_dkk": -35.51,
-     "pnl_pct": -0.4,
+     "pnl_dkk": -34.78,
+     "pnl_pct": -0.39,
      "weight_pct": 9.31,
      "opened": "2026-12-02T20:42:05+00:00"
     },
@@ -1127,10 +1139,10 @@
      "shares": 21,
      "price": 61.57,
      "currency": "USD",
-     "value_dkk": 8880.73,
+     "value_dkk": 8881.45,
      "cost_dkk": 9674.54,
-     "pnl_dkk": -793.81,
-     "pnl_pct": -8.21,
+     "pnl_dkk": -793.09,
+     "pnl_pct": -8.2,
      "weight_pct": 9.25,
      "opened": "2026-12-02T20:42:05+00:00"
     },
@@ -1140,10 +1152,10 @@
      "shares": 5,
      "price": 257.55,
      "currency": "USD",
-     "value_dkk": 8844.87,
+     "value_dkk": 8845.59,
      "cost_dkk": 9108.34,
-     "pnl_dkk": -263.47,
-     "pnl_pct": -2.89,
+     "pnl_dkk": -262.75,
+     "pnl_pct": -2.88,
      "weight_pct": 9.21,
      "opened": "2026-12-02T20:55:01+00:00"
     },
@@ -1153,10 +1165,10 @@
      "shares": 4,
      "price": 316.37,
      "currency": "USD",
-     "value_dkk": 8691.91,
+     "value_dkk": 8692.62,
      "cost_dkk": 9496.99,
-     "pnl_dkk": -805.08,
-     "pnl_pct": -8.48,
+     "pnl_dkk": -804.37,
+     "pnl_pct": -8.47,
      "weight_pct": 9.05,
      "opened": "2026-12-02T20:55:01+00:00"
     },
@@ -1166,10 +1178,10 @@
      "shares": 4,
      "price": 282.54,
      "currency": "USD",
-     "value_dkk": 7762.47,
+     "value_dkk": 7763.1,
      "cost_dkk": 8113.08,
-     "pnl_dkk": -350.61,
-     "pnl_pct": -4.32,
+     "pnl_dkk": -349.98,
+     "pnl_pct": -4.31,
      "weight_pct": 8.08,
      "opened": "2026-12-02T20:42:05+00:00"
     },
@@ -1179,10 +1191,10 @@
      "shares": 3,
      "price": 359.68,
      "currency": "USD",
-     "value_dkk": 7411.35,
+     "value_dkk": 7411.96,
      "cost_dkk": 7636.26,
-     "pnl_dkk": -224.91,
-     "pnl_pct": -2.95,
+     "pnl_dkk": -224.31,
+     "pnl_pct": -2.94,
      "weight_pct": 7.72,
      "opened": "2026-12-04T17:28:41+00:00"
     },
@@ -1513,6 +1525,10 @@
     },
     {
      "t": "2026-12-10T05:39:43+00:00",
+     "v": 97324.03
+    },
+    {
+     "t": "2026-12-10T05:56:38+00:00",
      "v": 97324.03
     }
    ],
