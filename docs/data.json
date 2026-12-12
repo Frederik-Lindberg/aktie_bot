@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T07:50:52+00:00",
+ "generated": "2026-12-12T10:07:20+00:00",
  "benchmark": "indeks",
  "tradable": 0,
  "depots": [
@@ -8,10 +8,10 @@
    "name": "Trend",
    "description": "Køber aktier i stærk og stabil optrend (momentum) og sælger, når trenden knækker.",
    "created": "2026-12-02T20:30:20+00:00",
-   "value": 97651.24,
+   "value": 97600.29,
    "cash": 9089.43,
    "start_value": 100000.0,
-   "return_pct": -2.35,
+   "return_pct": -2.4,
    "fees_total": 586.07,
    "n_trades": 10,
    "history": [
@@ -262,6 +262,10 @@
     {
      "t": "2026-12-12T07:50:52+00:00",
      "v": 97651.24
+    },
+    {
+     "t": "2026-12-12T10:07:20+00:00",
+     "v": 97600.29
     }
    ],
    "positions": [
@@ -275,20 +279,20 @@
      "cost_dkk": 9941.34,
      "pnl_dkk": 136.37,
      "pnl_pct": 1.37,
-     "weight_pct": 10.32,
+     "weight_pct": 10.33,
      "opened": "2026-12-02T20:32:20+00:00"
     },
     {
      "ticker": "BAVA.CO",
      "name": "Bavarian Nordic",
      "shares": 37,
-     "price": 262.8,
+     "price": 262.4,
      "currency": "DKK",
-     "value_dkk": 9723.6,
+     "value_dkk": 9708.8,
      "cost_dkk": 9863.6,
-     "pnl_dkk": -140.0,
-     "pnl_pct": -1.42,
-     "weight_pct": 9.96,
+     "pnl_dkk": -154.8,
+     "pnl_pct": -1.57,
+     "weight_pct": 9.95,
      "opened": "2026-12-03T09:35:35+00:00"
     },
     {
@@ -321,13 +325,13 @@
      "ticker": "AMBU-B.CO",
      "name": "Ambu",
      "shares": 103,
-     "price": 89.75,
+     "price": 90.7,
      "currency": "DKK",
-     "value_dkk": 9244.25,
+     "value_dkk": 9342.1,
      "cost_dkk": 9880.95,
-     "pnl_dkk": -636.7,
-     "pnl_pct": -6.44,
-     "weight_pct": 9.47,
+     "pnl_dkk": -538.85,
+     "pnl_pct": -5.45,
+     "weight_pct": 9.57,
      "opened": "2026-12-03T09:35:35+00:00"
     },
     {
@@ -353,20 +357,20 @@
      "cost_dkk": 9038.0,
      "pnl_dkk": -108.84,
      "pnl_pct": -1.2,
-     "weight_pct": 9.14,
+     "weight_pct": 9.15,
      "opened": "2026-12-02T20:30:20+00:00"
     },
     {
      "ticker": "GMAB.CO",
      "name": "Genmab",
      "shares": 2,
-     "price": 3960.0,
+     "price": 3893.0,
      "currency": "DKK",
-     "value_dkk": 7920.0,
+     "value_dkk": 7786.0,
      "cost_dkk": 8237.0,
-     "pnl_dkk": -317.0,
-     "pnl_pct": -3.85,
-     "weight_pct": 8.11,
+     "pnl_dkk": -451.0,
+     "pnl_pct": -5.48,
+     "weight_pct": 7.98,
      "opened": "2026-12-03T09:35:35+00:00"
     },
     {
@@ -524,10 +528,10 @@
    "name": "Kvalitet/værdi",
    "description": "Køber lønsomme selskaber med lav gæld og vækst til en fornuftig pris (nøgletal). Handler sjældent.",
    "created": "2026-12-02T20:42:05+00:00",
-   "value": 98372.23,
+   "value": 96904.21,
    "cash": 28.51,
    "start_value": 100000.0,
-   "return_pct": -1.63,
+   "return_pct": -3.1,
    "fees_total": 650.77,
    "n_trades": 10,
    "history": [
@@ -766,6 +770,10 @@
     {
      "t": "2026-12-12T07:50:52+00:00",
      "v": 98372.23
+    },
+    {
+     "t": "2026-12-12T10:07:20+00:00",
+     "v": 96904.21
     }
    ],
    "positions": [
@@ -773,52 +781,52 @@
      "ticker": "DANSKE.CO",
      "name": "Danske Bank",
      "shares": 37,
-     "price": 370.6,
+     "price": 361.8,
      "currency": "DKK",
-     "value_dkk": 13712.2,
+     "value_dkk": 13386.6,
      "cost_dkk": 13752.3,
-     "pnl_dkk": -40.1,
-     "pnl_pct": -0.29,
-     "weight_pct": 13.94,
+     "pnl_dkk": -365.7,
+     "pnl_pct": -2.66,
+     "weight_pct": 13.81,
      "opened": "2026-12-03T09:35:35+00:00"
     },
     {
      "ticker": "TTE.PA",
      "name": "TotalEnergies",
      "shares": 22,
-     "price": 79.77,
+     "price": 76.13,
      "currency": "EUR",
-     "value_dkk": 13118.35,
+     "value_dkk": 12519.75,
      "cost_dkk": 13586.76,
-     "pnl_dkk": -468.41,
-     "pnl_pct": -3.45,
-     "weight_pct": 13.34,
-     "opened": "2026-12-03T09:35:35+00:00"
-    },
-    {
-     "ticker": "ISP.MI",
-     "name": "Intesa Sanpaolo",
-     "shares": 243,
-     "price": 5.68,
-     "currency": "EUR",
-     "value_dkk": 10322.88,
-     "cost_dkk": 10633.02,
-     "pnl_dkk": -310.14,
-     "pnl_pct": -2.92,
-     "weight_pct": 10.49,
+     "pnl_dkk": -1067.02,
+     "pnl_pct": -7.85,
+     "weight_pct": 12.92,
      "opened": "2026-12-03T09:35:35+00:00"
     },
     {
      "ticker": "DTE.DE",
      "name": "Deutsche Telekom",
      "shares": 51,
-     "price": 26.83,
+     "price": 26.96,
      "currency": "EUR",
-     "value_dkk": 10228.4,
+     "value_dkk": 10277.96,
      "cost_dkk": 10490.89,
-     "pnl_dkk": -262.49,
-     "pnl_pct": -2.5,
-     "weight_pct": 10.4,
+     "pnl_dkk": -212.93,
+     "pnl_pct": -2.03,
+     "weight_pct": 10.61,
+     "opened": "2026-12-03T09:35:35+00:00"
+    },
+    {
+     "ticker": "ISP.MI",
+     "name": "Intesa Sanpaolo",
+     "shares": 243,
+     "price": 5.61,
+     "currency": "EUR",
+     "value_dkk": 10188.46,
+     "cost_dkk": 10633.02,
+     "pnl_dkk": -444.56,
+     "pnl_pct": -4.18,
+     "weight_pct": 10.51,
      "opened": "2026-12-03T09:35:35+00:00"
     },
     {
@@ -831,7 +839,7 @@
      "cost_dkk": 9514.59,
      "pnl_dkk": 211.69,
      "pnl_pct": 2.22,
-     "weight_pct": 9.89,
+     "weight_pct": 10.04,
      "opened": "2026-12-02T20:42:05+00:00"
     },
     {
@@ -844,33 +852,33 @@
      "cost_dkk": 8980.59,
      "pnl_dkk": 548.0,
      "pnl_pct": 6.1,
-     "weight_pct": 9.69,
+     "weight_pct": 9.83,
      "opened": "2026-12-02T20:42:05+00:00"
-    },
-    {
-     "ticker": "EQNR.OL",
-     "name": "Equinor",
-     "shares": 34,
-     "price": 388.8,
-     "currency": "NOK",
-     "value_dkk": 9192.63,
-     "cost_dkk": 9457.1,
-     "pnl_dkk": -264.47,
-     "pnl_pct": -2.8,
-     "weight_pct": 9.34,
-     "opened": "2026-12-03T09:35:35+00:00"
     },
     {
      "ticker": "SAN.PA",
      "name": "Sanofi",
      "shares": 12,
-     "price": 97.3,
+     "price": 98.33,
      "currency": "EUR",
-     "value_dkk": 8727.93,
+     "value_dkk": 8820.32,
      "cost_dkk": 9200.63,
-     "pnl_dkk": -472.7,
-     "pnl_pct": -5.14,
-     "weight_pct": 8.87,
+     "pnl_dkk": -380.31,
+     "pnl_pct": -4.13,
+     "weight_pct": 9.1,
+     "opened": "2026-12-03T09:35:35+00:00"
+    },
+    {
+     "ticker": "EQNR.OL",
+     "name": "Equinor",
+     "shares": 34,
+     "price": 366.2,
+     "currency": "NOK",
+     "value_dkk": 8658.29,
+     "cost_dkk": 9457.1,
+     "pnl_dkk": -798.82,
+     "pnl_pct": -8.45,
+     "weight_pct": 8.93,
      "opened": "2026-12-03T09:35:35+00:00"
     },
     {
@@ -883,20 +891,20 @@
      "cost_dkk": 9043.0,
      "pnl_dkk": -584.35,
      "pnl_pct": -6.46,
-     "weight_pct": 8.6,
+     "weight_pct": 8.73,
      "opened": "2026-12-02T20:42:05+00:00"
     },
     {
      "ticker": "ISS.CO",
      "name": "ISS",
      "shares": 17,
-     "price": 313.4,
+     "price": 312.4,
      "currency": "DKK",
-     "value_dkk": 5327.8,
+     "value_dkk": 5310.8,
      "cost_dkk": 5312.6,
-     "pnl_dkk": 15.2,
-     "pnl_pct": 0.29,
-     "weight_pct": 5.42,
+     "pnl_dkk": -1.8,
+     "pnl_pct": -0.03,
+     "weight_pct": 5.48,
      "opened": "2026-12-03T09:35:35+00:00"
     }
    ],
@@ -1028,10 +1036,10 @@
    "name": "Eksperter",
    "description": "Følger analytikernes anbefalinger og kursmål, insiderhandler og nyhederne (læst af Claude).",
    "created": "2026-12-02T20:42:05+00:00",
-   "value": 96016.34,
+   "value": 95822.67,
    "cash": 10388.04,
    "start_value": 100000.0,
-   "return_pct": -3.98,
+   "return_pct": -4.18,
    "fees_total": 712.24,
    "n_trades": 10,
    "history": [
@@ -1270,6 +1278,10 @@
     {
      "t": "2026-12-12T07:50:52+00:00",
      "v": 96016.34
+    },
+    {
+     "t": "2026-12-12T10:07:20+00:00",
+     "v": 95822.67
     }
    ],
    "positions": [
@@ -1277,13 +1289,13 @@
      "ticker": "ISP.MI",
      "name": "Intesa Sanpaolo",
      "shares": 242,
-     "price": 5.68,
+     "price": 5.61,
      "currency": "EUR",
-     "value_dkk": 10280.4,
+     "value_dkk": 10146.54,
      "cost_dkk": 10589.47,
-     "pnl_dkk": -309.07,
-     "pnl_pct": -2.92,
-     "weight_pct": 10.71,
+     "pnl_dkk": -442.93,
+     "pnl_pct": -4.18,
+     "weight_pct": 10.59,
      "opened": "2026-12-03T09:35:35+00:00"
     },
     {
@@ -1296,7 +1308,7 @@
      "cost_dkk": 9496.99,
      "pnl_dkk": 229.29,
      "pnl_pct": 2.41,
-     "weight_pct": 10.13,
+     "weight_pct": 10.15,
      "opened": "2026-12-02T20:55:01+00:00"
     },
     {
@@ -1309,7 +1321,7 @@
      "cost_dkk": 8980.59,
      "pnl_dkk": 548.0,
      "pnl_pct": 6.1,
-     "weight_pct": 9.92,
+     "weight_pct": 9.94,
      "opened": "2026-12-02T20:42:05+00:00"
     },
     {
@@ -1322,7 +1334,7 @@
      "cost_dkk": 9942.92,
      "pnl_dkk": -795.21,
      "pnl_pct": -8.0,
-     "weight_pct": 9.53,
+     "weight_pct": 9.55,
      "opened": "2026-12-02T20:42:05+00:00"
     },
     {
@@ -1335,7 +1347,7 @@
      "cost_dkk": 9674.54,
      "pnl_dkk": -886.99,
      "pnl_pct": -9.17,
-     "weight_pct": 9.15,
+     "weight_pct": 9.17,
      "opened": "2026-12-02T20:42:05+00:00"
     },
     {
@@ -1348,7 +1360,7 @@
      "cost_dkk": 9108.34,
      "pnl_dkk": -361.13,
      "pnl_pct": -3.96,
-     "weight_pct": 9.11,
+     "weight_pct": 9.13,
      "opened": "2026-12-02T20:55:01+00:00"
     },
     {
@@ -1361,7 +1373,7 @@
      "cost_dkk": 9662.72,
      "pnl_dkk": -923.21,
      "pnl_pct": -9.55,
-     "weight_pct": 9.1,
+     "weight_pct": 9.12,
      "opened": "2026-12-02T20:42:05+00:00"
     },
     {
@@ -1374,7 +1386,7 @@
      "cost_dkk": 8113.08,
      "pnl_dkk": -658.94,
      "pnl_pct": -8.12,
-     "weight_pct": 7.76,
+     "weight_pct": 7.78,
      "opened": "2026-12-02T20:42:05+00:00"
     },
     {
@@ -1387,20 +1399,20 @@
      "cost_dkk": 7636.26,
      "pnl_dkk": -530.99,
      "pnl_pct": -6.95,
-     "weight_pct": 7.4,
+     "weight_pct": 7.42,
      "opened": "2026-12-04T17:28:41+00:00"
     },
     {
      "ticker": "ADYEN.AS",
      "name": "Adyen",
      "shares": 1,
-     "price": 817.6,
+     "price": 809.6,
      "currency": "EUR",
-     "value_dkk": 6111.64,
+     "value_dkk": 6051.84,
      "cost_dkk": 6407.05,
-     "pnl_dkk": -295.4,
-     "pnl_pct": -4.61,
-     "weight_pct": 6.37,
+     "pnl_dkk": -355.21,
+     "pnl_pct": -5.54,
+     "weight_pct": 6.32,
      "opened": "2026-12-03T09:35:35+00:00"
     }
    ],
@@ -1532,10 +1544,10 @@
    "name": "Indeks",
    "description": "Køber verdensindekset (MSCI World) og holder det. Sammenligningsgrundlag for de andre depoter.",
    "created": "2026-12-02T20:30:20+00:00",
-   "value": 96845.26,
+   "value": 96608.9,
    "cash": 54.75,
    "start_value": 100000.0,
-   "return_pct": -3.15,
+   "return_pct": -3.39,
    "fees_total": 398.19,
    "n_trades": 1,
    "history": [
@@ -1786,6 +1798,10 @@
     {
      "t": "2026-12-12T07:50:52+00:00",
      "v": 96845.26
+    },
+    {
+     "t": "2026-12-12T10:07:20+00:00",
+     "v": 96608.9
     }
    ],
    "positions": [
@@ -1793,12 +1809,12 @@
      "ticker": "EUNL.DE",
      "name": "iShares MSCI World (verdensindeks)",
      "shares": 102,
-     "price": 126.94,
+     "price": 126.64,
      "currency": "EUR",
-     "value_dkk": 96790.51,
+     "value_dkk": 96554.15,
      "cost_dkk": 99945.25,
-     "pnl_dkk": -3154.74,
-     "pnl_pct": -3.16,
+     "pnl_dkk": -3391.1,
+     "pnl_pct": -3.39,
      "weight_pct": 99.94,
      "opened": "2026-12-03T09:35:35+00:00"
     }
