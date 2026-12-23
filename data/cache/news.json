@@ -5,28 +5,28 @@
 "summary": "Ingen nyheder fundet"
 },
 "AMD": {
-"score": -0.3,
-"summary": "Kongressen vedtog skrappe chip-eksportrestriktioner mod Kina; sektoren faldt, men Mizuho foretrækker AMD frem for Nvidia."
+"score": -0.1,
+"summary": "Nye eksportrestriktioner på AI-chips til Kina presser chipaktier, men AMD kan vinde på svækket Nvidia-voldgrav."
 },
 "AMZN": {
 "score": 0.05,
-"summary": "Amazon finansierer tidligt arbejde på 12 små atomreaktorer og indgår laseraftale med STMicroelectronics."
+"summary": "Retssejr i NYC om leveringslov; ellers primært generelle artikler."
 },
 "ASML.AS": {
-"score": -0.5,
-"summary": "Kongressen vedtog eksportlov, der kan ramme ASML's Kina-salg (ca. 20%) og service af installerede maskiner."
+"score": -0.4,
+"summary": "MATCH Act vedtaget med vetosikkert flertal truer ASML's Kina-salg; aktien faldt 4%."
 },
 "AVGO": {
-"score": -0.3,
-"summary": "Aktien faldt 4% efter Kongressens vedtagelse af chip-eksportrestriktioner mod Kina."
+"score": -0.1,
+"summary": "Nye eksportrestriktioner til Kina presser, men Erste opgraderer til Køb."
 },
 "CAT": {
-"score": 0.05,
-"summary": "Barclays ser køb efter 28% fald og rekordordrebog, men risiko ved Anthropic-datacenterprojekt."
+"score": 0.0,
+"summary": "Uændret kvartalsudbytte; ingen væsentlige nyheder."
 },
 "CRM": {
-"score": -0.15,
-"summary": "Piper Sandler hører fornyet 'SaaSpocalypse'-bekymring, og Anthropic vil erstatte tredjepartssoftware."
+"score": 0.0,
+"summary": "Ingen væsentlige nyheder; fortsat bekymring om AI-trussel mod SaaS."
 },
 "DSV.CO": {
 "score": 0.0,
@@ -34,76 +34,72 @@
 },
 "DTE.DE": {
 "score": 0.0,
-"summary": "Ingen væsentlige nyheder"
+"summary": "Ingen nyheder fundet"
 },
 "FLS.CO": {
 "score": 0.0,
 "summary": "Ingen nyheder fundet"
 },
 "GMAB.CO": {
-"score": 0.35,
-"summary": "Positivt fase 3-studie for EPKINLY-kombination i DLBCL, men forsinkelse af amerikansk førstelinje-ansøgning."
+"score": 0.2,
+"summary": "Positivt fase 3-studie for EPKINLY-kombination, men forsinkelse af amerikansk førstelinjeansøgning."
 },
 "GOOGL": {
-"score": 0.25,
-"summary": "Alphabet-aktien steg kraftigt efter lancering af AI-modellen Gemini Helium."
-},
-"INGA.AS": {
-"score": 0.15,
-"summary": "ING fortsætter tilbagekøb på 1,65 mia. euro; ellers primært generelle sektorartikler uden konkrete nyheder."
+"score": 0.1,
+"summary": "Waymo vokser kraftigt med 925.000 ture om ugen, men indtjeningen er endnu uklar."
 },
 "ISP.MI": {
 "score": 0.0,
 "summary": "Ingen væsentlige nyheder"
 },
 "META": {
-"score": 0.1,
-"summary": "Aktien steg 11% på AI-assistent, men regulatorer undersøger mulig konkurrencefordel; store AI-investeringer belaster cash flow."
+"score": 0.05,
+"summary": "Retssag om svindelannoncer godkendt, men Citi og KeyBanc fastholder positive anbefalinger."
 },
 "MSFT": {
 "score": 0.0,
 "summary": "Ingen væsentlige nyheder"
 },
 "NOW": {
-"score": -0.1,
-"summary": "Aktien ned 49% i år; Anthropic vil erstatte tredjepartssoftware, hvilket presser ServiceNow."
+"score": -0.2,
+"summary": "Ny gruppesøgsmål om vildledende AI-abonnementsoplysninger; aktien ned næsten 50% i år."
 },
 "NVDA": {
 "score": -0.35,
-"summary": "Aktien faldt 4% efter Kongressens vedtagelse af chip-eksportrestriktioner; tillidsproblemer omkring ledelsen."
+"summary": "S&P nedjusterer kreditvurdering til AA- med negativt udsyn; nye eksportrestriktioner til Kina."
 },
 "ORCL": {
-"score": -0.1,
-"summary": "Michael Burry advarer om, at Oracle kan fejle, hvis OpenAI kollapser; stærkt Q2 tidligere i december."
+"score": -0.15,
+"summary": "TrendForce sænker AI-serverprognose og advarer om risici for Oracle pga. Kina-restriktioner."
 },
 "RHM.DE": {
 "score": 0.0,
 "summary": "Ingen væsentlige nyheder"
 },
 "SAP.DE": {
-"score": -0.25,
-"summary": "Kritisk aktivt udnyttet sikkerhedshul i NetWeaver; CISA beordrer føderale myndigheder til udbedring."
+"score": 0.05,
+"summary": "Køber AI-planlægningsselskabet Pigment for ca. 3 mia. dollar; aktivt udnyttet sikkerhedshul i NetWeaver."
 },
 "SU.PA": {
 "score": 0.0,
 "summary": "Ingen væsentlige nyheder"
 },
 "UBER": {
-"score": 0.05,
-"summary": "Udvidet Darden-partnerskab og Rosenblatt-købsanbefaling modvægtes af frygt for robotaxa-konkurrence."
+"score": 0.1,
+"summary": "Retssejr mod NYC-lov og udvidet robotaxi-samarbejde med Pony AI i Berlin."
 },
 "UNH": {
-"score": 0.05,
-"summary": "Bevidst medlemsbeskæring for at genoprette rentabilitet; høj fri pengestrøm fremhæves."
+"score": 0.0,
+"summary": "Raymond James sænker kursmål til $430, men fastholder Strong Buy."
 },
 "V": {
 "score": 0.15,
-"summary": "Visa rapporterer 5% vækst i amerikansk julehandel, dobbelt så meget som sidste år."
+"summary": "Stærkt julesalg, op 5% ifølge Visas data, understøtter betalingsvolumen."
 },
 "VWS.CO": {
-"score": 0.05,
-"summary": "Undersøgelse af havvinge-brud frikender V236-design og peger på produktionshåndtering."
+"score": 0.0,
+"summary": "Ingen væsentlige nyheder"
 }
 },
-"date": "2026-12-22"
+"date": "2026-12-23"
 }
