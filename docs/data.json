@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T23:27:44+00:00",
+ "generated": "2026-12-24T23:48:16+00:00",
  "benchmark": "indeks",
  "tradable": 0,
  "depots": [
@@ -8,7 +8,7 @@
    "name": "Trend",
    "description": "Køber aktier i stærk og stabil optrend (momentum) og sælger, når trenden knækker.",
    "created": "2026-12-02T20:30:20+00:00",
-   "value": 99783.99,
+   "value": 99783.72,
    "cash": 9089.43,
    "start_value": 100000.0,
    "return_pct": -0.22,
@@ -554,6 +554,10 @@
     {
      "t": "2026-12-24T23:27:44+00:00",
      "v": 99783.99
+    },
+    {
+     "t": "2026-12-24T23:48:16+00:00",
+     "v": 99783.72
     }
    ],
    "positions": [
@@ -576,10 +580,10 @@
      "shares": 56,
      "price": 23.88,
      "currency": "EUR",
-     "value_dkk": 9995.9,
+     "value_dkk": 9995.63,
      "cost_dkk": 9945.59,
-     "pnl_dkk": 50.31,
-     "pnl_pct": 0.51,
+     "pnl_dkk": 50.05,
+     "pnl_pct": 0.5,
      "weight_pct": 10.02,
      "opened": "2026-12-03T09:35:35+00:00"
     },
@@ -816,7 +820,7 @@
    "name": "Kvalitet/værdi",
    "description": "Køber lønsomme selskaber med lav gæld og vækst til en fornuftig pris (nøgletal). Handler sjældent.",
    "created": "2026-12-02T20:42:05+00:00",
-   "value": 102198.83,
+   "value": 102197.66,
    "cash": 28.51,
    "start_value": 100000.0,
    "return_pct": 2.2,
@@ -1350,6 +1354,10 @@
     {
      "t": "2026-12-24T23:27:44+00:00",
      "v": 102198.83
+    },
+    {
+     "t": "2026-12-24T23:48:16+00:00",
+     "v": 102197.66
     }
    ],
    "positions": [
@@ -1372,9 +1380,9 @@
      "shares": 22,
      "price": 79.03,
      "currency": "EUR",
-     "value_dkk": 12996.14,
+     "value_dkk": 12995.79,
      "cost_dkk": 13586.76,
-     "pnl_dkk": -590.63,
+     "pnl_dkk": -590.97,
      "pnl_pct": -4.35,
      "weight_pct": 12.72,
      "opened": "2026-12-03T09:35:35+00:00"
@@ -1398,10 +1406,10 @@
      "shares": 51,
      "price": 29.17,
      "currency": "EUR",
-     "value_dkk": 11120.04,
+     "value_dkk": 11119.74,
      "cost_dkk": 10490.89,
-     "pnl_dkk": 629.14,
-     "pnl_pct": 6.0,
+     "pnl_dkk": 628.84,
+     "pnl_pct": 5.99,
      "weight_pct": 10.88,
      "opened": "2026-12-03T09:35:35+00:00"
     },
@@ -1411,9 +1419,9 @@
      "shares": 243,
      "price": 5.78,
      "currency": "EUR",
-     "value_dkk": 10507.74,
+     "value_dkk": 10507.46,
      "cost_dkk": 10633.02,
-     "pnl_dkk": -125.29,
+     "pnl_dkk": -125.57,
      "pnl_pct": -1.18,
      "weight_pct": 10.28,
      "opened": "2026-12-03T09:35:35+00:00"
@@ -1450,9 +1458,9 @@
      "shares": 12,
      "price": 100.66,
      "currency": "EUR",
-     "value_dkk": 9028.96,
+     "value_dkk": 9028.72,
      "cost_dkk": 9200.63,
-     "pnl_dkk": -171.67,
+     "pnl_dkk": -171.91,
      "pnl_pct": -1.87,
      "weight_pct": 8.83,
      "opened": "2026-12-03T09:35:35+00:00"
@@ -1612,7 +1620,7 @@
    "name": "Eksperter",
    "description": "Følger analytikernes anbefalinger og kursmål, insiderhandler og nyhederne (læst af Claude).",
    "created": "2026-12-02T20:42:05+00:00",
-   "value": 102549.18,
+   "value": 102548.73,
    "cash": 10388.04,
    "start_value": 100000.0,
    "return_pct": 2.55,
@@ -2146,6 +2154,10 @@
     {
      "t": "2026-12-24T23:27:44+00:00",
      "v": 102549.18
+    },
+    {
+     "t": "2026-12-24T23:48:16+00:00",
+     "v": 102548.73
     }
    ],
    "positions": [
@@ -2168,9 +2180,9 @@
      "shares": 242,
      "price": 5.78,
      "currency": "EUR",
-     "value_dkk": 10464.5,
+     "value_dkk": 10464.22,
      "cost_dkk": 10589.47,
-     "pnl_dkk": -124.97,
+     "pnl_dkk": -125.25,
      "pnl_pct": -1.18,
      "weight_pct": 10.2,
      "opened": "2026-12-03T09:35:35+00:00"
@@ -2272,10 +2284,10 @@
      "shares": 1,
      "price": 844.6,
      "currency": "EUR",
-     "value_dkk": 6313.22,
+     "value_dkk": 6313.05,
      "cost_dkk": 6407.05,
-     "pnl_dkk": -93.83,
-     "pnl_pct": -1.46,
+     "pnl_dkk": -94.0,
+     "pnl_pct": -1.47,
      "weight_pct": 6.16,
      "opened": "2026-12-03T09:35:35+00:00"
     }
@@ -2408,10 +2420,10 @@
    "name": "Indeks",
    "description": "Køber verdensindekset (MSCI World) og holder det. Sammenligningsgrundlag for de andre depoter.",
    "created": "2026-12-02T20:30:20+00:00",
-   "value": 100116.01,
+   "value": 100113.33,
    "cash": 54.75,
    "start_value": 100000.0,
-   "return_pct": 0.12,
+   "return_pct": 0.11,
    "fees_total": 398.19,
    "n_trades": 1,
    "history": [
@@ -2954,6 +2966,10 @@
     {
      "t": "2026-12-24T23:27:44+00:00",
      "v": 100116.01
+    },
+    {
+     "t": "2026-12-24T23:48:16+00:00",
+     "v": 100113.33
     }
    ],
    "positions": [
@@ -2963,10 +2979,10 @@
      "shares": 102,
      "price": 131.24,
      "currency": "EUR",
-     "value_dkk": 100061.27,
+     "value_dkk": 100058.59,
      "cost_dkk": 99945.25,
-     "pnl_dkk": 116.01,
-     "pnl_pct": 0.12,
+     "pnl_dkk": 113.33,
+     "pnl_pct": 0.11,
      "weight_pct": 99.95,
      "opened": "2026-12-03T09:35:35+00:00"
     }
