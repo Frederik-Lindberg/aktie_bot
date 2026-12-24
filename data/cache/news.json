@@ -5,28 +5,28 @@
 "summary": "Ingen nyheder fundet"
 },
 "AMD": {
-"score": -0.1,
-"summary": "Nye eksportrestriktioner på AI-chips til Kina presser chipaktier, men AMD kan vinde på svækket Nvidia-voldgrav."
+"score": 0.2,
+"summary": "Rekordkvartal og bullish analytikerforventninger, men usikkerhed om kinesisk chip-eksportlov."
 },
 "AMZN": {
-"score": 0.05,
-"summary": "Retssejr i NYC om leveringslov; ellers primært generelle artikler."
+"score": 0.0,
+"summary": "Ingen væsentlige nyheder."
 },
 "ASML.AS": {
-"score": -0.4,
-"summary": "MATCH Act vedtaget med vetosikkert flertal truer ASML's Kina-salg; aktien faldt 4%."
+"score": -0.3,
+"summary": "Kongressen vedtager skrappe eksportrestriktioner mod Kina, der kan ramme ASML's salg."
 },
 "AVGO": {
-"score": -0.1,
-"summary": "Nye eksportrestriktioner til Kina presser, men Erste opgraderer til Køb."
+"score": 0.1,
+"summary": "Stærk kursstigning og opjusteret AI-prognose, men CEO og ledere har solgt aktier."
 },
 "CAT": {
 "score": 0.0,
-"summary": "Uændret kvartalsudbytte; ingen væsentlige nyheder."
+"summary": "Ingen væsentlige nyheder."
 },
 "CRM": {
-"score": 0.0,
-"summary": "Ingen væsentlige nyheder; fortsat bekymring om AI-trussel mod SaaS."
+"score": 0.1,
+"summary": "AI-efterspørgsel og genaccelererende vækst samt sikkerhedsopkøb og Gemini-integration."
 },
 "DSV.CO": {
 "score": 0.0,
@@ -45,61 +45,61 @@
 "summary": "Positivt fase 3-studie for EPKINLY-kombination, men forsinkelse af amerikansk førstelinjeansøgning."
 },
 "GOOGL": {
-"score": 0.1,
-"summary": "Waymo vokser kraftigt med 925.000 ture om ugen, men indtjeningen er endnu uklar."
+"score": -0.1,
+"summary": "Alphabet har stoppet aktietilbagekøb og sælger aktier for at finansiere AI-investeringer."
 },
 "ISP.MI": {
 "score": 0.0,
-"summary": "Ingen væsentlige nyheder"
+"summary": "Ingen væsentlige nyheder."
 },
 "META": {
-"score": 0.05,
-"summary": "Retssag om svindelannoncer godkendt, men Citi og KeyBanc fastholder positive anbefalinger."
+"score": -0.3,
+"summary": "Hollandsk domstol stopper salg af smartbriller; tilbagekøb erstattet af aktiesalg, men Muse AI vinder frem."
 },
 "MSFT": {
-"score": 0.0,
-"summary": "Ingen væsentlige nyheder"
+"score": -0.05,
+"summary": "Udlejning af AI-kapacitet til kinesiske firmaer kan give politisk risiko; ellers ingen væsentlige nyheder."
 },
 "NOW": {
-"score": -0.2,
-"summary": "Ny gruppesøgsmål om vildledende AI-abonnementsoplysninger; aktien ned næsten 50% i år."
+"score": 0.1,
+"summary": "BT-partnerskab om suveræn platform og Wells Fargo ser kursfordobling efter 50% fald."
 },
 "NVDA": {
-"score": -0.35,
-"summary": "S&P nedjusterer kreditvurdering til AA- med negativt udsyn; nye eksportrestriktioner til Kina."
+"score": -0.2,
+"summary": "Kritik af CEO Jensen Huang og usikkerhed om chip-eksportlov til Kina."
 },
 "ORCL": {
 "score": -0.15,
-"summary": "TrendForce sænker AI-serverprognose og advarer om risici for Oracle pga. Kina-restriktioner."
+"summary": "Fair value-estimat sænket og bekymring om OpenAI-afhængighed og gældsfinansieret AI-satsning."
 },
 "RHM.DE": {
-"score": 0.0,
-"summary": "Ingen væsentlige nyheder"
+"score": 0.05,
+"summary": "Forsvarssektoren stiger bredt; ingen selskabsspecifikke nyheder."
 },
 "SAP.DE": {
-"score": 0.05,
-"summary": "Køber AI-planlægningsselskabet Pigment for ca. 3 mia. dollar; aktivt udnyttet sikkerhedshul i NetWeaver."
+"score": -0.1,
+"summary": "Køber Pigment for ca. 3 mia. dollar, men aktivt udnyttet kritisk sikkerhedsfejl i NetWeaver."
 },
 "SU.PA": {
 "score": 0.0,
-"summary": "Ingen væsentlige nyheder"
+"summary": "Lancering af Easy UPS 3S Pro i Chile; ingen væsentlige nyheder."
 },
 "UBER": {
-"score": 0.1,
-"summary": "Retssejr mod NYC-lov og udvidet robotaxi-samarbejde med Pony AI i Berlin."
+"score": -0.1,
+"summary": "Konkurrencepres fra Teslas Cybercabs og spekulation om Kalanicks tilbagevenden; partnerskaber udvides."
 },
 "UNH": {
 "score": 0.0,
-"summary": "Raymond James sænker kursmål til $430, men fastholder Strong Buy."
+"summary": "Raymond James sænker kursmål til $430 men fastholder Strong Buy; fokus på marginer."
 },
 "V": {
-"score": 0.15,
-"summary": "Stærkt julesalg, op 5% ifølge Visas data, understøtter betalingsvolumen."
+"score": 0.05,
+"summary": "Ny stablecoin-kort med MoonPay og stærk e-handelsvækst; ingen væsentlige nyheder."
 },
 "VWS.CO": {
 "score": 0.0,
-"summary": "Ingen væsentlige nyheder"
+"summary": "Ingen væsentlige nyheder."
 }
 },
-"date": "2026-12-23"
+"date": "2026-12-24"
 }
