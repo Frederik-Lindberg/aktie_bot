@@ -5,28 +5,28 @@
 "summary": "Ingen nyheder fundet"
 },
 "AMD": {
-"score": 0.2,
-"summary": "Rekordkvartal og bullish analytikerforventninger, men usikkerhed om kinesisk chip-eksportlov."
+"score": 0.1,
+"summary": "Kun generelle AI-chipartikler; positiv omtale af GPU-muligheder, men ingen konkrete selskabsnyheder."
 },
 "AMZN": {
 "score": 0.0,
-"summary": "Ingen væsentlige nyheder."
+"summary": "Ingen væsentlige nyheder; bilmarkedsplads udvides og Klarman har Amazon som største position."
 },
 "ASML.AS": {
-"score": -0.3,
-"summary": "Kongressen vedtager skrappe eksportrestriktioner mod Kina, der kan ramme ASML's salg."
+"score": -0.4,
+"summary": "Trump underskriver Kina-chiplov, der kan koste ASML 10-20 procent af omsætningen."
 },
 "AVGO": {
-"score": 0.1,
-"summary": "Stærk kursstigning og opjusteret AI-prognose, men CEO og ledere har solgt aktier."
+"score": 0.05,
+"summary": "Ingen væsentlige nyheder; stærk pengestrøm fremhævet i sammenligning med Intel."
 },
 "CAT": {
 "score": 0.0,
-"summary": "Ingen væsentlige nyheder."
+"summary": "Ingen væsentlige nyheder; omtalt som mulig AI-vinder via datacenterefterspørgsel."
 },
 "CRM": {
-"score": 0.1,
-"summary": "AI-efterspørgsel og genaccelererende vækst samt sikkerhedsopkøb og Gemini-integration."
+"score": -0.15,
+"summary": "Værste december nogensinde efter svagere prognose og gældsfinansieret tilbagekøb, trods rekordomsætning."
 },
 "DSV.CO": {
 "score": 0.0,
@@ -41,69 +41,65 @@
 "summary": "Ingen nyheder fundet"
 },
 "GMAB.CO": {
-"score": 0.2,
-"summary": "Positivt fase 3-studie for EPKINLY-kombination, men forsinkelse af amerikansk førstelinjeansøgning."
+"score": 0.0,
+"summary": "Ingen nyheder fundet"
 },
 "GOOGL": {
-"score": -0.1,
-"summary": "Alphabet har stoppet aktietilbagekøb og sælger aktier for at finansiere AI-investeringer."
-},
-"INGA.AS": {
-"score": 0.05,
-"summary": "Ingen væsentlige selskabsnyheder; kun ING-makroanalyse og mulig lempelse for vestlige bankers exit fra Rusland."
+"score": 0.15,
+"summary": "Anthropic-ejerandel stiger i værdi, og TPU-chips ses som seriøs konkurrent til Nvidia."
 },
 "ISP.MI": {
 "score": 0.0,
-"summary": "Ingen væsentlige nyheder."
+"summary": "Ingen væsentlige nyheder"
 },
 "META": {
-"score": -0.3,
-"summary": "Hollandsk domstol stopper salg af smartbriller; tilbagekøb erstattet af aktiesalg, men Muse AI vinder frem."
+"score": -0.05,
+"summary": "Ingen væsentlige nyheder; generel debat om AI-capex, gældsudstedelse og forlængede betalingsvilkår hos Nvidia."
 },
 "MSFT": {
-"score": -0.05,
-"summary": "Udlejning af AI-kapacitet til kinesiske firmaer kan give politisk risiko; ellers ingen væsentlige nyheder."
+"score": 0.0,
+"summary": "Ingen væsentlige nyheder; Azure-vækst nævnt, men risiko for lavere OpenAI-værdiansættelse kan presse ejerandel."
 },
 "NOW": {
-"score": 0.1,
-"summary": "BT-partnerskab om suveræn platform og Wells Fargo ser kursfordobling efter 50% fald."
+"score": -0.05,
+"summary": "Aktien ned 46,5 procent i 2026 trods vækst; AI-kontrakter over 1 mia. dollar, ingen nye begivenheder."
 },
 "NVDA": {
-"score": -0.2,
-"summary": "Kritik af CEO Jensen Huang og usikkerhed om chip-eksportlov til Kina."
+"score": 0.3,
+"summary": "SpaceX planlægger angiveligt køb af Nvidia-chips for 250 mia. dollar i 2027."
 },
 "ORCL": {
-"score": -0.15,
-"summary": "Fair value-estimat sænket og bekymring om OpenAI-afhængighed og gældsfinansieret AI-satsning."
+"score": -0.3,
+"summary": "Topledere forlader Oracle, og OpenAI udgør omkring halvdelen af ordrebeholdningen, hvilket øger risikoen."
 },
 "RHM.DE": {
 "score": 0.05,
-"summary": "Forsvarssektoren stiger bredt; ingen selskabsspecifikke nyheder."
+"summary": "Ingen væsentlige nyheder; forsvarssektoren leder europæiske kursstigninger."
 },
 "SAP.DE": {
-"score": -0.1,
-"summary": "Køber Pigment for ca. 3 mia. dollar, men aktivt udnyttet kritisk sikkerhedsfejl i NetWeaver."
+"score": 0.05,
+"summary": "Opkøber AI-planlægningsselskabet Pigment for ca. 3 mia. dollar, men aktivt udnyttet kritisk sikkerhedshul i NetWeaver."
 },
 "SU.PA": {
-"score": 0.0,
-"summary": "Lancering af Easy UPS 3S Pro i Chile; ingen væsentlige nyheder."
+"score": 0.05,
+"summary": "Lancerer Easy UPS 3S Pro i Chile til datacentre; mindre produktnyhed."
 },
 "UBER": {
-"score": -0.1,
-"summary": "Konkurrencepres fra Teslas Cybercabs og spekulation om Kalanicks tilbagevenden; partnerskaber udvides."
+"score": 0.15,
+"summary": "Uber lancerer autonom kørsel i Berlin med Verne og Pony.ai; Teslas Cybercab er konkurrencerisiko."
 },
 "UNH": {
-"score": 0.0,
-"summary": "Raymond James sænker kursmål til $430 men fastholder Strong Buy; fokus på marginer."
+"score": 0.05,
+"summary": "Raymond James sænker kursmål til 430 dollar men fastholder Strong Buy; ellers få konkrete nyheder."
 },
 "V": {
 "score": 0.05,
-"summary": "Ny stablecoin-kort med MoonPay og stærk e-handelsvækst; ingen væsentlige nyheder."
+"summary": "Ingen væsentlige nyheder; aktien på rekordniveau og solide julehandelsdata."
 },
 "VWS.CO": {
 "score": 0.0,
-"summary": "Ingen væsentlige nyheder."
+"summary": "Ingen nyheder fundet"
 }
 },
-"date": "2026-12-24"
+"date": "2026-12-25"
 }
