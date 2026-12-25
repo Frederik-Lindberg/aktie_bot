@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T16:32:09+00:00",
+ "generated": "2026-12-25T18:40:28+00:00",
  "benchmark": "indeks",
  "tradable": 0,
  "depots": [
@@ -565,6 +565,10 @@
     },
     {
      "t": "2026-12-25T16:32:09+00:00",
+     "v": 99823.21
+    },
+    {
+     "t": "2026-12-25T18:40:28+00:00",
      "v": 99823.21
     }
    ],
@@ -1374,6 +1378,10 @@
     {
      "t": "2026-12-25T16:32:09+00:00",
      "v": 102192.83
+    },
+    {
+     "t": "2026-12-25T18:40:28+00:00",
+     "v": 102192.83
     }
    ],
    "positions": [
@@ -1636,10 +1644,10 @@
    "name": "Eksperter",
    "description": "Følger analytikernes anbefalinger og kursmål, insiderhandler og nyhederne (læst af Claude).",
    "created": "2026-12-02T20:42:05+00:00",
-   "value": 102181.91,
+   "value": 102598.9,
    "cash": 10388.04,
    "start_value": 100000.0,
-   "return_pct": 2.18,
+   "return_pct": 2.6,
    "fees_total": 712.24,
    "n_trades": 10,
    "history": [
@@ -2182,6 +2190,10 @@
     {
      "t": "2026-12-25T16:32:09+00:00",
      "v": 102181.91
+    },
+    {
+     "t": "2026-12-25T18:40:28+00:00",
+     "v": 102598.9
     }
    ],
    "positions": [
@@ -2195,7 +2207,7 @@
      "cost_dkk": 9496.99,
      "pnl_dkk": 1631.83,
      "pnl_pct": 17.18,
-     "weight_pct": 10.89,
+     "weight_pct": 10.85,
      "opened": "2026-12-02T20:55:01+00:00"
     },
     {
@@ -2208,7 +2220,7 @@
      "cost_dkk": 10589.47,
      "pnl_dkk": -125.25,
      "pnl_pct": -1.18,
-     "weight_pct": 10.24,
+     "weight_pct": 10.2,
      "opened": "2026-12-03T09:35:35+00:00"
     },
     {
@@ -2221,7 +2233,20 @@
      "cost_dkk": 8980.59,
      "pnl_dkk": 1311.99,
      "pnl_pct": 14.61,
-     "weight_pct": 10.07,
+     "weight_pct": 10.03,
+     "opened": "2026-12-02T20:42:05+00:00"
+    },
+    {
+     "ticker": "AMD",
+     "name": "AMD",
+     "shares": 3,
+     "price": 481.1,
+     "currency": "USD",
+     "value_dkk": 10079.72,
+     "cost_dkk": 9662.72,
+     "pnl_dkk": 417.0,
+     "pnl_pct": 4.32,
+     "weight_pct": 9.82,
      "opened": "2026-12-02T20:42:05+00:00"
     },
     {
@@ -2234,20 +2259,7 @@
      "cost_dkk": 9942.92,
      "pnl_dkk": -166.37,
      "pnl_pct": -1.67,
-     "weight_pct": 9.57,
-     "opened": "2026-12-02T20:42:05+00:00"
-    },
-    {
-     "ticker": "AMD",
-     "name": "AMD",
-     "shares": 3,
-     "price": 0.0,
-     "currency": "USD",
-     "value_dkk": 9662.72,
-     "cost_dkk": 9662.72,
-     "pnl_dkk": 0.0,
-     "pnl_pct": 0.0,
-     "weight_pct": 9.46,
+     "weight_pct": 9.53,
      "opened": "2026-12-02T20:42:05+00:00"
     },
     {
@@ -2260,7 +2272,7 @@
      "cost_dkk": 9108.34,
      "pnl_dkk": 466.8,
      "pnl_pct": 5.12,
-     "weight_pct": 9.37,
+     "weight_pct": 9.33,
      "opened": "2026-12-02T20:55:01+00:00"
     },
     {
@@ -2273,7 +2285,7 @@
      "cost_dkk": 9674.54,
      "pnl_dkk": -630.03,
      "pnl_pct": -6.51,
-     "weight_pct": 8.85,
+     "weight_pct": 8.82,
      "opened": "2026-12-02T20:42:05+00:00"
     },
     {
@@ -2286,7 +2298,7 @@
      "cost_dkk": 8113.08,
      "pnl_dkk": 69.42,
      "pnl_pct": 0.86,
-     "weight_pct": 8.01,
+     "weight_pct": 7.98,
      "opened": "2026-12-02T20:42:05+00:00"
     },
     {
@@ -2299,7 +2311,7 @@
      "cost_dkk": 7636.26,
      "pnl_dkk": -295.94,
      "pnl_pct": -3.88,
-     "weight_pct": 7.18,
+     "weight_pct": 7.15,
      "opened": "2026-12-04T17:28:41+00:00"
     },
     {
@@ -2312,7 +2324,7 @@
      "cost_dkk": 6407.05,
      "pnl_dkk": -80.54,
      "pnl_pct": -1.26,
-     "weight_pct": 6.19,
+     "weight_pct": 6.17,
      "opened": "2026-12-03T09:35:35+00:00"
     }
    ],
@@ -3001,6 +3013,10 @@
     },
     {
      "t": "2026-12-25T16:32:09+00:00",
+     "v": 100113.33
+    },
+    {
+     "t": "2026-12-25T18:40:28+00:00",
      "v": 100113.33
     }
    ],
