@@ -2,31 +2,31 @@
 "data": {
 "ADYEN.AS": {
 "score": 0.0,
-"summary": "Ingen nyheder fundet"
+"summary": "Ingen væsentlige nyheder"
 },
 "AMD": {
-"score": 0.1,
-"summary": "Kun generelle AI-chipartikler; positiv omtale af GPU-muligheder, men ingen konkrete selskabsnyheder."
+"score": -0.3,
+"summary": "Nye amerikanske eksportrestriktioner til Kina presser chipaktier; CEO Lisa Su solgte aktier for 16 mio. dollar."
 },
 "AMZN": {
-"score": 0.0,
-"summary": "Ingen væsentlige nyheder; bilmarkedsplads udvides og Klarman har Amazon som største position."
+"score": -0.1,
+"summary": "FT: Sikkerhedsfejl i Amazons AI-sundhedsassistent kunne have eksponeret patientdata."
 },
 "ASML.AS": {
-"score": -0.4,
-"summary": "Trump underskriver Kina-chiplov, der kan koste ASML 10-20 procent af omsætningen."
+"score": -0.35,
+"summary": "Ny amerikansk lov strammer eksport af chipudstyr til Kina og kan ramme ASML's kinesiske salg."
 },
 "AVGO": {
-"score": 0.05,
-"summary": "Ingen væsentlige nyheder; stærk pengestrøm fremhævet i sammenligning med Intel."
+"score": -0.25,
+"summary": "Chipaktier falder, da eksportrestriktioner over for Kina bliver lov."
 },
 "CAT": {
-"score": 0.0,
-"summary": "Ingen væsentlige nyheder; omtalt som mulig AI-vinder via datacenterefterspørgsel."
+"score": -0.2,
+"summary": "Gruppesøgsmål påstår overdrevet AI-datacenterefterspørgsel og undervurderet forhandlerlager."
 },
 "CRM": {
-"score": -0.15,
-"summary": "Værste december nogensinde efter svagere prognose og gældsfinansieret tilbagekøb, trods rekordomsætning."
+"score": 0.05,
+"summary": "Salesforce i forhandlinger om opkøb af Noma Security for ca. 1,6-1,7 mia. dollar."
 },
 "DSV.CO": {
 "score": 0.0,
@@ -45,65 +45,61 @@
 "summary": "Ingen nyheder fundet"
 },
 "GOOGL": {
-"score": 0.15,
-"summary": "Anthropic-ejerandel stiger i værdi, og TPU-chips ses som seriøs konkurrent til Nvidia."
+"score": 0.0,
+"summary": "Ingen væsentlige nyheder"
 },
 "ISP.MI": {
 "score": 0.0,
 "summary": "Ingen væsentlige nyheder"
 },
-"ITX.MC": {
-"score": 0.3,
-"summary": "Erste Group opgraderer Inditex fra Hold til Køb med positivt syn på aktiemarkederne i 2027."
-},
 "META": {
-"score": -0.05,
-"summary": "Ingen væsentlige nyheder; generel debat om AI-capex, gældsudstedelse og forlængede betalingsvilkår hos Nvidia."
+"score": 0.0,
+"summary": "Ingen væsentlige nyheder"
 },
 "MSFT": {
-"score": 0.0,
-"summary": "Ingen væsentlige nyheder; Azure-vækst nævnt, men risiko for lavere OpenAI-værdiansættelse kan presse ejerandel."
+"score": -0.05,
+"summary": "Nadella advarer om AI-investeringsfeber; ellers primært generelle AI-artikler."
 },
 "NOW": {
-"score": -0.05,
-"summary": "Aktien ned 46,5 procent i 2026 trods vækst; AI-kontrakter over 1 mia. dollar, ingen nye begivenheder."
+"score": 0.1,
+"summary": "EY udvider til største globale udrulning af ServiceNows EmployeeWorks."
 },
 "NVDA": {
-"score": 0.3,
-"summary": "SpaceX planlægger angiveligt køb af Nvidia-chips for 250 mia. dollar i 2027."
+"score": -0.4,
+"summary": "Skærpede eksportrestriktioner til Kina træder i kraft 1. januar; øget kongresgranskning af Nvidia."
 },
 "ORCL": {
-"score": -0.3,
-"summary": "Topledere forlader Oracle, og OpenAI udgør omkring halvdelen af ordrebeholdningen, hvilket øger risikoen."
+"score": -0.35,
+"summary": "OpenAI missede angiveligt interne Q4-mål og brændte 13,5 mia. dollar, hvilket presser Oracle."
 },
 "RHM.DE": {
-"score": 0.05,
-"summary": "Ingen væsentlige nyheder; forsvarssektoren leder europæiske kursstigninger."
+"score": 0.0,
+"summary": "Ingen væsentlige nyheder"
 },
 "SAP.DE": {
-"score": 0.05,
-"summary": "Opkøber AI-planlægningsselskabet Pigment for ca. 3 mia. dollar, men aktivt udnyttet kritisk sikkerhedshul i NetWeaver."
+"score": 0.15,
+"summary": "SAP i eksklusive forhandlinger om opkøb af AI-planlægningsselskabet Pigment."
 },
 "SU.PA": {
-"score": 0.05,
-"summary": "Lancerer Easy UPS 3S Pro i Chile til datacentre; mindre produktnyhed."
+"score": 0.0,
+"summary": "Ingen væsentlige nyheder"
 },
 "UBER": {
-"score": 0.15,
-"summary": "Uber lancerer autonom kørsel i Berlin med Verne og Pony.ai; Teslas Cybercab er konkurrencerisiko."
+"score": 0.05,
+"summary": "Landsdækkende Intercity-lancering med Zoomcar i Indien; Burry ser aktien som attraktiv."
 },
 "UNH": {
-"score": 0.05,
-"summary": "Raymond James sænker kursmål til 430 dollar men fastholder Strong Buy; ellers få konkrete nyheder."
+"score": 0.1,
+"summary": "UnitedHealth byder 30 dollar per aktie på Surgery Partners; bud vurderes sandsynligvis overlegent."
 },
 "V": {
 "score": 0.05,
-"summary": "Ingen væsentlige nyheder; aktien på rekordniveau og solide julehandelsdata."
+"summary": "Visa på rekordhøjde og indgår telehealth-partnerskab med GIDX."
 },
 "VWS.CO": {
 "score": 0.0,
 "summary": "Ingen nyheder fundet"
 }
 },
-"date": "2026-12-25"
+"date": "2026-12-28"
 }
