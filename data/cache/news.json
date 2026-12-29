@@ -6,27 +6,27 @@
 },
 "AMD": {
 "score": -0.3,
-"summary": "Nye amerikanske eksportrestriktioner til Kina presser chipaktier; CEO Lisa Su solgte aktier for 16 mio. dollar."
+"summary": "Nye amerikanske eksportregler til Kina og OpenAI's skuffende Q4 presser aktien; CEO har solgt aktier."
 },
 "AMZN": {
 "score": -0.1,
-"summary": "FT: Sikkerhedsfejl i Amazons AI-sundhedsassistent kunne have eksponeret patientdata."
+"summary": "Sikkerhedsfejl i AI-sundhedsassistent, forsinkede satellitopsendelser og stort lån til AI-chips."
 },
 "ASML.AS": {
 "score": -0.35,
-"summary": "Ny amerikansk lov strammer eksport af chipudstyr til Kina og kan ramme ASML's kinesiske salg."
+"summary": "Ny lov skærper eksport af chipudstyr til Kina, et vigtigt marked for ASML."
 },
 "AVGO": {
-"score": -0.25,
-"summary": "Chipaktier falder, da eksportrestriktioner over for Kina bliver lov."
+"score": -0.15,
+"summary": "Chipaktier falder på nye eksportrestriktioner til Kina."
 },
 "CAT": {
 "score": -0.2,
-"summary": "Gruppesøgsmål påstår overdrevet AI-datacenterefterspørgsel og undervurderet forhandlerlager."
+"summary": "Gruppesøgsmål om overdrevet AI-datacenterefterspørgsel og forventet forhandlerlagerafvikling."
 },
 "CRM": {
 "score": 0.05,
-"summary": "Salesforce i forhandlinger om opkøb af Noma Security for ca. 1,6-1,7 mia. dollar."
+"summary": "Rapporteret opkøb af Noma Security for ca. 1,6 mia. dollar; aktien er faldet kraftigt."
 },
 "DSV.CO": {
 "score": 0.0,
@@ -53,53 +53,53 @@
 "summary": "Ingen væsentlige nyheder"
 },
 "META": {
-"score": 0.0,
-"summary": "Ingen væsentlige nyheder"
+"score": 0.05,
+"summary": "Forhandlinger med Amazon om AI-shoppingagenter; ellers ingen væsentlige nyheder."
 },
 "MSFT": {
-"score": -0.05,
-"summary": "Nadella advarer om AI-investeringsfeber; ellers primært generelle AI-artikler."
+"score": 0.05,
+"summary": "Positive fondsbreve om Azure-acceleration, men Nadella advarer om AI-forbrug."
 },
 "NOW": {
 "score": 0.1,
-"summary": "EY udvider til største globale udrulning af ServiceNows EmployeeWorks."
+"summary": "EY udvider til største globale udrulning af EmployeeWorks."
 },
 "NVDA": {
-"score": -0.4,
-"summary": "Skærpede eksportrestriktioner til Kina træder i kraft 1. januar; øget kongresgranskning af Nvidia."
+"score": -0.3,
+"summary": "Nye eksportregler til Kina træder i kraft 1. januar og øget politisk pres."
 },
 "ORCL": {
 "score": -0.35,
-"summary": "OpenAI missede angiveligt interne Q4-mål og brændte 13,5 mia. dollar, hvilket presser Oracle."
+"summary": "OpenAI's Q4-miss og stort cashforbrug rammer Oracle; eksportregel påvirkede ordrebeholdning."
 },
 "RHM.DE": {
-"score": 0.0,
-"summary": "Ingen væsentlige nyheder"
+"score": 0.05,
+"summary": "Forsvarssektoren stiger i Europa; ingen selskabsspecifikke nyheder."
 },
 "SAP.DE": {
-"score": 0.15,
-"summary": "SAP i eksklusive forhandlinger om opkøb af AI-planlægningsselskabet Pigment."
+"score": 0.2,
+"summary": "I eksklusive forhandlinger om opkøb af AI-planlægningsselskabet Pigment."
 },
 "SU.PA": {
-"score": 0.0,
-"summary": "Ingen væsentlige nyheder"
+"score": 0.05,
+"summary": "Lancerer Easy UPS 3S Pro i Chile til datacentre."
 },
 "UBER": {
 "score": 0.05,
-"summary": "Landsdækkende Intercity-lancering med Zoomcar i Indien; Burry ser aktien som attraktiv."
+"summary": "Intercity-udrulning i Indien med Zoomcar; robotaxi-konkurrence fra Tesla og Waymo består."
 },
 "UNH": {
 "score": 0.1,
-"summary": "UnitedHealth byder 30 dollar per aktie på Surgery Partners; bud vurderes sandsynligvis overlegent."
+"summary": "Uopfordret bud på 30 dollar per aktie for Surgery Partners, vurderet som potentielt overlegent."
 },
 "V": {
 "score": 0.05,
-"summary": "Visa på rekordhøjde og indgår telehealth-partnerskab med GIDX."
+"summary": "Rekordkurs og nyt telehealth-partnerskab med GIDX."
 },
 "VWS.CO": {
 "score": 0.0,
 "summary": "Ingen nyheder fundet"
 }
 },
-"date": "2026-12-28"
+"date": "2026-12-29"
 }
