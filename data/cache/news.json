@@ -1,33 +1,5 @@
 {
 "data": {
-"ADYEN.AS": {
-"score": 0.0,
-"summary": "Ingen væsentlige nyheder"
-},
-"AMD": {
-"score": 0.1,
-"summary": "Kunder overvejer AMD som alternativ til Nvidia; OpenAI-warrant fortsat uindfriet, skærpede chipeksportregler giver usikkerhed."
-},
-"AMZN": {
-"score": 0.0,
-"summary": "Ingen væsentlige nyheder"
-},
-"ASML.AS": {
-"score": -0.2,
-"summary": "Nye amerikanske eksportrestriktioner truer ASML's Kina-salg og servicebusiness, trods rekordsalg og opjusteret 2026-outlook."
-},
-"AVGO": {
-"score": 0.2,
-"summary": "Erste opgraderer Broadcom til køb, kontrakteret omsætning når 186 mia. dollar."
-},
-"CAT": {
-"score": -0.05,
-"summary": "Aktien 45% under juni-toppen efter tilbagetog fra AI-strømaktier; ingen nye selskabsnyheder."
-},
-"CRM": {
-"score": -0.05,
-"summary": "Aktien ned ca. 40% i år under softwaresektorens pres; ingen konkrete selskabsnyheder."
-},
 "DSV.CO": {
 "score": 0.0,
 "summary": "Ingen nyheder fundet"
@@ -43,63 +15,7 @@
 "GMAB.CO": {
 "score": 0.0,
 "summary": "Ingen nyheder fundet"
-},
-"GOOGL": {
-"score": -0.35,
-"summary": "Hacker stjal kode til Gemini 4-modeller; aktien faldt, men ingen kunde- eller træningsdata blev kompromitteret."
-},
-"ISP.MI": {
-"score": 0.0,
-"summary": "Ingen væsentlige nyheder"
-},
-"META": {
-"score": 0.0,
-"summary": "Ingen væsentlige nyheder"
-},
-"MSFT": {
-"score": -0.1,
-"summary": "Azures forspring over Google Cloud skrumper og kan miste andenpladsen allerede dette kvartal."
-},
-"NOW": {
-"score": 0.05,
-"summary": "EY's store EmployeeWorks-udrulning positiv, men aktien presset af retssager og svag softwarestemning."
-},
-"NVDA": {
-"score": -0.15,
-"summary": "Stigende konkurrence fra Google og AMD samt strammere chipeksportregler; SpaceX planlægger store chipkøb."
-},
-"ORCL": {
-"score": -0.2,
-"summary": "Rapporteret OpenAI-skuffelse sætter fokus på risiko i 638 mia. dollar ordrebog og høj gæld."
-},
-"RHM.DE": {
-"score": 0.05,
-"summary": "Forsvarssektoren førte europæiske stigninger; ingen konkrete selskabsnyheder."
-},
-"SAP.DE": {
-"score": 0.0,
-"summary": "Ingen væsentlige nyheder"
-},
-"SU.PA": {
-"score": 0.05,
-"summary": "Lancerer Easy UPS 3S Pro i Chile til datacentre; mindre produktnyhed."
-},
-"UBER": {
-"score": -0.15,
-"summary": "Aktien faldt 3,2% midt i bekymring over Teslas Cybercab-konkurrence; Kingdom Holding solgte aktier."
-},
-"UNH": {
-"score": 0.0,
-"summary": "UnitedHealth byder 28 dollar pr. aktie for Surgery Partners; lille opkøb med konkurrenceretlig risiko."
-},
-"V": {
-"score": 0.05,
-"summary": "Nyt telehealth-betalingssamarbejde med GIDX og prepaid-kort i Egypten; mindre positive nyheder."
-},
-"VWS.CO": {
-"score": 0.0,
-"summary": "Ingen væsentlige nyheder"
 }
 },
-"date": "2026-12-30"
+"date": "2026-12-31"
 }
