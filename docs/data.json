@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T00:42:27+00:00",
+ "generated": "2027-01-02T00:56:50+00:00",
  "benchmark": "indeks",
  "tradable": 0,
  "depots": [
@@ -745,6 +745,10 @@
     },
     {
      "t": "2027-01-02T00:42:27+00:00",
+     "v": 99640.85
+    },
+    {
+     "t": "2027-01-02T00:56:50+00:00",
      "v": 99640.85
     }
    ],
@@ -1734,6 +1738,10 @@
     {
      "t": "2027-01-02T00:42:27+00:00",
      "v": 103083.58
+    },
+    {
+     "t": "2027-01-02T00:56:50+00:00",
+     "v": 103083.58
     }
    ],
    "positions": [
@@ -1996,10 +2004,10 @@
    "name": "Eksperter",
    "description": "Følger analytikernes anbefalinger og kursmål, insiderhandler og nyhederne (læst af Claude).",
    "created": "2026-12-02T20:42:05+00:00",
-   "value": 101799.43,
+   "value": 101610.53,
    "cash": 10388.04,
    "start_value": 100000.0,
-   "return_pct": 1.8,
+   "return_pct": 1.61,
    "fees_total": 712.24,
    "n_trades": 10,
    "history": [
@@ -2722,6 +2730,10 @@
     {
      "t": "2027-01-02T00:42:27+00:00",
      "v": 101799.43
+    },
+    {
+     "t": "2027-01-02T00:56:50+00:00",
+     "v": 101610.53
     }
    ],
    "positions": [
@@ -2735,7 +2747,7 @@
      "cost_dkk": 9496.99,
      "pnl_dkk": 1475.16,
      "pnl_pct": 15.53,
-     "weight_pct": 10.78,
+     "weight_pct": 10.8,
      "opened": "2026-12-02T20:55:01+00:00"
     },
     {
@@ -2748,7 +2760,7 @@
      "cost_dkk": 10589.47,
      "pnl_dkk": 8.75,
      "pnl_pct": 0.08,
-     "weight_pct": 10.41,
+     "weight_pct": 10.43,
      "opened": "2026-12-03T09:35:35+00:00"
     },
     {
@@ -2761,7 +2773,7 @@
      "cost_dkk": 8980.59,
      "pnl_dkk": 990.78,
      "pnl_pct": 11.03,
-     "weight_pct": 9.8,
+     "weight_pct": 9.81,
      "opened": "2026-12-02T20:42:05+00:00"
     },
     {
@@ -2774,7 +2786,7 @@
      "cost_dkk": 9662.72,
      "pnl_dkk": 257.95,
      "pnl_pct": 2.67,
-     "weight_pct": 9.75,
+     "weight_pct": 9.76,
      "opened": "2026-12-02T20:42:05+00:00"
     },
     {
@@ -2787,7 +2799,7 @@
      "cost_dkk": 9942.92,
      "pnl_dkk": -214.98,
      "pnl_pct": -2.16,
-     "weight_pct": 9.56,
+     "weight_pct": 9.57,
      "opened": "2026-12-02T20:42:05+00:00"
     },
     {
@@ -2800,7 +2812,7 @@
      "cost_dkk": 9108.34,
      "pnl_dkk": 464.81,
      "pnl_pct": 5.1,
-     "weight_pct": 9.4,
+     "weight_pct": 9.42,
      "opened": "2026-12-02T20:55:01+00:00"
     },
     {
@@ -2813,7 +2825,7 @@
      "cost_dkk": 9674.54,
      "pnl_dkk": -982.97,
      "pnl_pct": -10.16,
-     "weight_pct": 8.54,
+     "weight_pct": 8.55,
      "opened": "2026-12-02T20:42:05+00:00"
     },
     {
@@ -2826,20 +2838,20 @@
      "cost_dkk": 8113.08,
      "pnl_dkk": -136.04,
      "pnl_pct": -1.68,
-     "weight_pct": 7.84,
+     "weight_pct": 7.85,
      "opened": "2026-12-02T20:42:05+00:00"
     },
     {
      "ticker": "UNH",
      "name": "UnitedHealth",
      "shares": 3,
-     "price": 0.0,
+     "price": 350.1,
      "currency": "USD",
-     "value_dkk": 7636.26,
+     "value_dkk": 7447.36,
      "cost_dkk": 7636.26,
-     "pnl_dkk": 0.0,
-     "pnl_pct": 0.0,
-     "weight_pct": 7.5,
+     "pnl_dkk": -188.9,
+     "pnl_pct": -2.47,
+     "weight_pct": 7.33,
      "opened": "2026-12-04T17:28:41+00:00"
     },
     {
@@ -2852,7 +2864,7 @@
      "cost_dkk": 6407.05,
      "pnl_dkk": -64.02,
      "pnl_pct": -1.0,
-     "weight_pct": 6.23,
+     "weight_pct": 6.24,
      "opened": "2026-12-03T09:35:35+00:00"
     }
    ],
@@ -3721,6 +3733,10 @@
     },
     {
      "t": "2027-01-02T00:42:27+00:00",
+     "v": 101750.05
+    },
+    {
+     "t": "2027-01-02T00:56:50+00:00",
      "v": 101750.05
     }
    ],
